@@ -1,0 +1,5 @@
+build/node_modules/
+assets/img/
+assets/plates/
+out/
+__pycache__/

@@ -1,0 +1,6670 @@
+{
+ "collections": [
+  {
+   "id": "identity",
+   "name": {
+    "ar": "الهوية",
+    "en": "Identity"
+   }
+  },
+  {
+   "id": "ultra-reality",
+   "name": {
+    "ar": "ما وراء الواقع",
+    "en": "Ultra Reality"
+   }
+  },
+  {
+   "id": "the-feminine",
+   "name": {
+    "ar": "الأنثوي",
+    "en": "The Feminine"
+   }
+  },
+  {
+   "id": "communication",
+   "name": {
+    "ar": "التواصل",
+    "en": "Communication"
+   }
+  },
+  {
+   "id": "kinda-self-portraits",
+   "name": {
+    "ar": "شبه بورتريهات ذاتية",
+    "en": "Kinda Self-Portraits"
+   }
+  },
+  {
+   "id": "baseera",
+   "name": {
+    "ar": "بصيرة",
+    "en": "Baseera"
+   }
+  },
+  {
+   "id": "pens",
+   "name": {
+    "ar": "أقلام",
+    "en": "Pens"
+   }
+  },
+  {
+   "id": "painting",
+   "name": {
+    "ar": "لوحات",
+    "en": "Painting"
+   }
+  },
+  {
+   "id": "digital",
+   "name": {
+    "ar": "أعمال رقمية وكولاج",
+    "en": "Digital Artworks & Collage"
+   }
+  },
+  {
+   "id": "before-48",
+   "name": {
+    "ar": "قبل ٤٨",
+    "en": "Before 48"
+   }
+  },
+  {
+   "id": "painting-collage",
+   "name": {
+    "ar": "رسم وكولاج وتوضيح",
+    "en": "Painting, Collage & Illustration"
+   }
+  },
+  {
+   "id": "figure-drawing",
+   "name": {
+    "ar": "رسم الجسد واسكتشات",
+    "en": "Figure Drawing & Sketches"
+   }
+  }
+ ],
+ "works": [
+  {
+   "id": "identity-001",
+   "collection": "identity",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-001.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-001-t.webp",
+    "w": 1134,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "30×25 cm",
+   "label": "3",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 320.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-002",
+   "collection": "identity",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-002.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-002-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "30×25 cm",
+   "label": "2",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-003",
+   "collection": "identity",
+   "title": {
+    "ar": "بورتريه ذاتي",
+    "en": "Self-Portrait"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-003.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-003-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "40×50 cm",
+   "label": "4",
+   "medium": {
+    "ar": "باستيل زيتي على قماش",
+    "en": "Oil Pastel on Canvas"
+   },
+   "price": {
+    "amount": 1000.0,
+    "currency": "USD"
+   },
+   "note": {
+    "ar": "Collab with Abdulmusin AL-Rowais",
+    "en": "Collab with Abdulmusin AL-Rowais"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-004",
+   "collection": "identity",
+   "title": {
+    "ar": "أن تكون حجازيًا",
+    "en": "Being Hijazi"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-004.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-004-t.webp",
+    "w": 1058,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "40×50 cm",
+   "label": "6",
+   "medium": {
+    "ar": "ألوان زيتية على قماش",
+    "en": "Oil Painting on Canvas"
+   },
+   "price": {
+    "amount": 1800.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-005",
+   "collection": "identity",
+   "title": {
+    "ar": "أنا",
+    "en": "I am"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-005.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-005-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "30×40 cm",
+   "label": "1",
+   "medium": {
+    "ar": "باستيل زيتي على ورق مقوّى",
+    "en": "Oil Pastel on Cardboard Paper"
+   },
+   "price": {
+    "amount": 800.0,
+    "currency": "USD"
+   },
+   "note": {
+    "ar": "Paris",
+    "en": "Paris"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-006",
+   "collection": "identity",
+   "title": {
+    "ar": "ربما",
+    "en": "Could be"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-006.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-006-t.webp",
+    "w": 956,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "20×60 cm",
+   "medium": {
+    "ar": "ألوان زيتية وأكريليك على خشب MDF",
+    "en": "Oil Painting and Acrylic on MDF"
+   },
+   "price": {
+    "amount": 4000.0,
+    "currency": "USD"
+   },
+   "note": {
+    "ar": "Paris · this Collection is a surreal vision to a Saudi culture how can be based on Saudi black Cummunity features. · 1000$ Per 1",
+    "en": "Paris · this Collection is a surreal vision to a Saudi culture how can be based on Saudi black Cummunity features. · 1000$ Per 1"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-007",
+   "collection": "identity",
+   "title": {
+    "ar": "هوية",
+    "en": "Identity"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-007.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-007-t.webp",
+    "w": 904,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "30×15 cm",
+   "medium": {
+    "ar": "باستيل زيتي على ورق",
+    "en": "Oil Pastel on paper"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-008",
+   "collection": "identity",
+   "title": {
+    "ar": "مركز",
+    "en": "Markaz"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-008.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-008-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "year": 2025,
+   "medium": {
+    "ar": "باستيل زيتي وأكريليك على قماش",
+    "en": "Oil Pastel and Acrylic on Canvas"
+   },
+   "price": {
+    "amount": 2200.0,
+    "currency": "USD"
+   },
+   "note": {
+    "ar": "3 artworks · Exhibited in Misk · part of Body of the city artwors, archiving for · Old District in Jeddah",
+    "en": "3 artworks · Exhibited in Misk · part of Body of the city artwors, archiving for · Old District in Jeddah"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-009",
+   "collection": "identity",
+   "title": {
+    "ar": "تذكّر",
+    "en": "Remembering"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-009.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-009-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "year": 2025,
+   "medium": {
+    "ar": "باستيل زيتي وأكريليك على قماش",
+    "en": "Oil Pastel and Acrylic on Canvas"
+   },
+   "price": {
+    "amount": 2200.0,
+    "currency": "USD"
+   },
+   "note": {
+    "ar": "Exhibited in Misk, Riyadh · part of Body of the city artwors, archiving for · Old District in Jeddah",
+    "en": "Exhibited in Misk, Riyadh · part of Body of the city artwors, archiving for · Old District in Jeddah"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-010",
+   "collection": "identity",
+   "title": {
+    "ar": "بورتريه ذاتي",
+    "en": "Self-portrait"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-010.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-010-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "30×15 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "note": {
+    "ar": "(أعوذ بكلمات الله التامات من شر ماخلق ) · is Protaction words in Islam",
+    "en": "(أعوذ بكلمات الله التامات من شر ماخلق ) · is Protaction words in Islam"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-011",
+   "collection": "identity",
+   "title": {
+    "ar": "بورتريه ذاتي",
+    "en": "Self-portrait"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-011.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-011-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "30×15 cm",
+   "label": "11",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 266.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "identity-012",
+   "collection": "identity",
+   "title": {
+    "ar": "بورتريه ذاتي",
+    "en": "Self-portrait"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/identity-012.webp",
+    "thumb": "/gallery/ahmad-haddad/identity-012-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "30×15 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 250.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "ultra-reality-001",
+   "collection": "ultra-reality",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/ultra-reality-001.webp",
+    "thumb": "/gallery/ahmad-haddad/ultra-reality-001-t.webp",
+    "w": 412,
+    "h": 512
+   },
+   "year": 2025,
+   "size": "30×20 cm",
+   "label": "13",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 400.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "ultra-reality-002",
+   "collection": "ultra-reality",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/ultra-reality-002.webp",
+    "thumb": "/gallery/ahmad-haddad/ultra-reality-002-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "year": 2026,
+   "size": "40×30 cm",
+   "medium": {
+    "ar": "باستيل زيتي على كرتون",
+    "en": "Oil Pastel on Cardboard"
+   },
+   "price": {
+    "amount": 533.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "ultra-reality-003",
+   "collection": "ultra-reality",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/ultra-reality-003.webp",
+    "thumb": "/gallery/ahmad-haddad/ultra-reality-003-t.webp",
+    "w": 1068,
+    "h": 1400
+   },
+   "year": 2025,
+   "size": "59×42 cm",
+   "label": "12",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 800.0,
+    "currency": "USD"
+   },
+   "note": {
+    "ar": "Paris",
+    "en": "Paris"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-001",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-001.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-001-t.webp",
+    "w": 1104,
+    "h": 1400
+   },
+   "year": 2026,
+   "size": "10×15 cm",
+   "label": "22",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 400.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-002",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-002.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-002-t.webp",
+    "w": 1106,
+    "h": 1400
+   },
+   "year": 2026,
+   "size": "30×40 cm",
+   "label": "19",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 400.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-003",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-003.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-003-t.webp",
+    "w": 1400,
+    "h": 1049
+   },
+   "year": 2025,
+   "size": "59×42 cm",
+   "label": "15",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "note": {
+    "ar": "Paris",
+    "en": "Paris"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-004",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-004.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-004-t.webp",
+    "w": 1400,
+    "h": 1049
+   },
+   "year": 2025,
+   "size": "59×42 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق، معالجة رقمية",
+    "en": "Pen Ballpoint on Paper, digitally processed"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-005",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-005.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-005-t.webp",
+    "w": 1030,
+    "h": 1400
+   },
+   "year": 2020,
+   "size": "30×40 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-006",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-006.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-006-t.webp",
+    "w": 1400,
+    "h": 1149
+   },
+   "year": 2026,
+   "size": "10×15 cm",
+   "label": "21",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 480.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-007",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-007.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-007-t.webp",
+    "w": 1150,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "30×40 cm",
+   "label": "17",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 490.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-008",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-008.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-008-t.webp",
+    "w": 1093,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "20×30 cm",
+   "label": "24.7",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 319.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-009",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-009.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-009-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "20×30 cm",
+   "label": "27",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-010",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-010.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-010-t.webp",
+    "w": 1101,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "20×30 cm",
+   "label": "24.5",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 319.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-011",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-011.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-011-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "20×30 cm",
+   "label": "25",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 380.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-012",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-012.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-012-t.webp",
+    "w": 1126,
+    "h": 1400
+   },
+   "year": 2026,
+   "size": "20×30 cm",
+   "label": "23",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 550.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-013",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-013.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-013-t.webp",
+    "w": 1400,
+    "h": 1050
+   },
+   "year": 2024,
+   "size": "20×30 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 310.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-014",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-014.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-014-t.webp",
+    "w": 1008,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "20×30 cm",
+   "label": "24",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 390.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-015",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-015.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-015-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "year": 2026,
+   "size": "30×60 cm",
+   "medium": {
+    "ar": "باستيل زيتي على كرتون",
+    "en": "Oil Pastel on Cardboard"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-016",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-016.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-016-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2026,
+   "size": "20×30 cm",
+   "label": "29",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 319.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-017",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-017.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-017-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2021,
+   "size": "15×20 cm",
+   "label": "35",
+   "medium": {
+    "ar": "قلم رصاص على ورق",
+    "en": "Pencil on Paper"
+   },
+   "price": {
+    "amount": 250.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-018",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-018.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-018-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "20×30 cm",
+   "label": "28",
+   "medium": {
+    "ar": "باستيل ناعم على ورق",
+    "en": "Soft Pastel on Paper"
+   },
+   "price": {
+    "amount": 370.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-019",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-019.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-019-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "15×20 cm",
+   "label": "36",
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "price": {
+    "amount": 250.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-020",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-020.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-020-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2026,
+   "size": "20×30 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-021",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-021.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-021-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "10×15 cm",
+   "label": "34",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 250.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-022",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-022.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-022-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "20×30 cm",
+   "label": "31",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 319.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-023",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-023.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-023-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "20×30 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "the-feminine-024",
+   "collection": "the-feminine",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/the-feminine-024.webp",
+    "thumb": "/gallery/ahmad-haddad/the-feminine-024-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "10×15 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 250.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "communication-001",
+   "collection": "communication",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/communication-001.webp",
+    "thumb": "/gallery/ahmad-haddad/communication-001-t.webp",
+    "w": 1400,
+    "h": 1049
+   },
+   "year": 2025,
+   "size": "20×30 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق، معالجة رقمية",
+    "en": "Pen Ballpoint on Paper, digitally processed"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "communication-002",
+   "collection": "communication",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/communication-002.webp",
+    "thumb": "/gallery/ahmad-haddad/communication-002-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "20×30 cm",
+   "label": "38",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "communication-003",
+   "collection": "communication",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/communication-003.webp",
+    "thumb": "/gallery/ahmad-haddad/communication-003-t.webp",
+    "w": 1080,
+    "h": 1400
+   },
+   "year": 2023,
+   "size": "20×30 cm",
+   "label": "37",
+   "medium": {
+    "ar": "قلم حبر جاف وباستيل على ورق",
+    "en": "Pen Ballpoint and Pastel on Paper"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "communication-004",
+   "collection": "communication",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/communication-004.webp",
+    "thumb": "/gallery/ahmad-haddad/communication-004-t.webp",
+    "w": 1368,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "20×30 cm",
+   "label": "41",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق، معالجة رقمية",
+    "en": "Pen Ballpoint on Paper, digitally processed"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "communication-005",
+   "collection": "communication",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/communication-005.webp",
+    "thumb": "/gallery/ahmad-haddad/communication-005-t.webp",
+    "w": 1400,
+    "h": 1050
+   },
+   "year": 2026,
+   "size": "20×15 cm",
+   "label": "39",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "communication-006",
+   "collection": "communication",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/communication-006.webp",
+    "thumb": "/gallery/ahmad-haddad/communication-006-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "30×100 cm",
+   "label": "42",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 620.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-001",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-001.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-001-t.webp",
+    "w": 857,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "15×30 cm",
+   "medium": {
+    "ar": "باستيل زيتي على ورق",
+    "en": "Oil Pastel on Paper"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-002",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-002.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-002-t.webp",
+    "w": 1400,
+    "h": 1050
+   },
+   "year": 2024,
+   "size": "15×20 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-003",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-003.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-003-t.webp",
+    "w": 1400,
+    "h": 1050
+   },
+   "year": 2024,
+   "size": "15×20 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-004",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-004.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-004-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2023,
+   "size": "15×20 cm",
+   "label": "50",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 250.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-005",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-005.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-005-t.webp",
+    "w": 881,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "15×30 cm",
+   "medium": {
+    "ar": "باستيل زيتي على ورق",
+    "en": "Oil Pastel on Paper"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-006",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-006.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-006-t.webp",
+    "w": 977,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "15×20 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 400.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-007",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-007.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-007-t.webp",
+    "w": 984,
+    "h": 1400
+   },
+   "year": 2023,
+   "size": "15×20 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-008",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-008.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-008-t.webp",
+    "w": 1003,
+    "h": 1400
+   },
+   "year": 2023,
+   "size": "15×20 cm",
+   "label": "45",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-009",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-009.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-009-t.webp",
+    "w": 1400,
+    "h": 981
+   },
+   "year": 2024,
+   "size": "29×42 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 400.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-010",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-010.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-010-t.webp",
+    "w": 1400,
+    "h": 788
+   },
+   "year": 2022,
+   "size": "15×20 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-011",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-011.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-011-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "15×20 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 250.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-012",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-012.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-012-t.webp",
+    "w": 1058,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "15×20 cm",
+   "label": "54",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-013",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-013.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-013-t.webp",
+    "w": 1046,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "15×20 cm",
+   "label": "53",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-014",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-014.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-014-t.webp",
+    "w": 1054,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "89×115 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 600.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-015",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-015.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-015-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "15×20 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 280.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-016",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-016.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-016-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "29×42 cm",
+   "medium": {
+    "ar": "قلم حبر جاف وألوان مائية على كرتون",
+    "en": "Pen Ballpoint, watercolor on Cardboard"
+   },
+   "price": {
+    "amount": 450.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-017",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-017.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-017-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2022,
+   "size": "15×20 cm",
+   "medium": {
+    "ar": "قلم حبر جاف على ورق",
+    "en": "Pen Ballpoint on Paper"
+   },
+   "price": {
+    "amount": 250.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "kinda-self-portraits-018",
+   "collection": "kinda-self-portraits",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/kinda-self-portraits-018.webp",
+    "thumb": "/gallery/ahmad-haddad/kinda-self-portraits-018-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "source": "canva"
+  },
+  {
+   "id": "baseera-001",
+   "collection": "baseera",
+   "title": {
+    "ar": "ريدباي",
+    "en": "Redbuy"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/baseera-001.webp",
+    "thumb": "/gallery/ahmad-haddad/baseera-001-t.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   "year": 2019,
+   "size": "59×84 cm",
+   "medium": {
+    "ar": "قلم حبر جاف وألوان مائية",
+    "en": "Ballpoint pen and watercolor"
+   },
+   "price": {
+    "amount": 1200,
+    "currency": "SAR",
+    "from": true
+   },
+   "note": {
+    "ar": "قابل للطباعة بأحجام مختلفة، والسعر يبدأ من المبلغ المذكور",
+    "en": "Printable in different sizes; price starts from the amount shown"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "baseera-002",
+   "collection": "baseera",
+   "title": {
+    "ar": "كوني",
+    "en": "Universal"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/baseera-002.webp",
+    "thumb": "/gallery/ahmad-haddad/baseera-002-t.webp",
+    "w": 1350,
+    "h": 955
+   },
+   "year": 2019,
+   "size": "59×84 cm",
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on paper"
+   },
+   "price": {
+    "amount": 1170,
+    "currency": "SAR",
+    "from": true
+   },
+   "note": {
+    "ar": "قابل للطباعة بأحجام مختلفة، والسعر يبدأ من المبلغ المذكور",
+    "en": "Printable in different sizes; price starts from the amount shown"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "baseera-003",
+   "collection": "baseera",
+   "title": {
+    "ar": "ظل أحمر",
+    "en": "Red Shadow"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/baseera-003.webp",
+    "thumb": "/gallery/ahmad-haddad/baseera-003-t.webp",
+    "w": 997,
+    "h": 1350
+   },
+   "year": 2019,
+   "size": "42×59 cm",
+   "medium": {
+    "ar": "قلم حبر جاف وألوان مائية",
+    "en": "Ballpoint pen and watercolor"
+   },
+   "price": {
+    "amount": 1060,
+    "currency": "SAR",
+    "from": true
+   },
+   "note": {
+    "ar": "قابل للطباعة بأحجام مختلفة، والسعر يبدأ من المبلغ المذكور",
+    "en": "Printable in different sizes; price starts from the amount shown"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "baseera-004",
+   "collection": "baseera",
+   "title": {
+    "ar": "ريتا",
+    "en": "Rita"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/baseera-004.webp",
+    "thumb": "/gallery/ahmad-haddad/baseera-004-t.webp",
+    "w": 1080,
+    "h": 766
+   },
+   "year": 2020,
+   "size": "42×59 cm",
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on paper"
+   },
+   "price": {
+    "amount": 1300,
+    "currency": "SAR",
+    "from": true
+   },
+   "note": {
+    "ar": "قابل للطباعة بأحجام مختلفة، والسعر يبدأ من المبلغ المذكور",
+    "en": "Printable in different sizes; price starts from the amount shown"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-001",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-001.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-001-t.webp",
+    "w": 1100,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-002",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-002.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-002-t.webp",
+    "w": 1049,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-003",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-003.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-003-t.webp",
+    "w": 647,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-004",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-004.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-004-t.webp",
+    "w": 1200,
+    "h": 1200
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-005",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-005.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-005-t.webp",
+    "w": 1049,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-006",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-006.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-006-t.webp",
+    "w": 1049,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-007",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-007.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-007-t.webp",
+    "w": 1049,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-008",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-008.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-008-t.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-009",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-009.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-009-t.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-010",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-010.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-010-t.webp",
+    "w": 1080,
+    "h": 1080
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-011",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-011.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-011-t.webp",
+    "w": 1280,
+    "h": 908
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-012",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-012.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-012-t.webp",
+    "w": 1280,
+    "h": 897
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-013",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-013.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-013-t.webp",
+    "w": 1200,
+    "h": 1200
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-014",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-014.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-014-t.webp",
+    "w": 1080,
+    "h": 853
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-015",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-015.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-015-t.webp",
+    "w": 1280,
+    "h": 967
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-016",
+   "collection": "pens",
+   "title": {
+    "ar": "هيكل",
+    "en": "Skeleton"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-016.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-016-t.webp",
+    "w": 1014,
+    "h": 1400
+   },
+   "year": 2019,
+   "size": "59×42 cm",
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-017",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-017.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-017-t.webp",
+    "w": 1280,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-018",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-018.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-018-t.webp",
+    "w": 1024,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-019",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-019.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-019-t.webp",
+    "w": 1280,
+    "h": 901
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-020",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-020.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-020-t.webp",
+    "w": 614,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-021",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-021.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-021-t.webp",
+    "w": 1350,
+    "h": 952
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-022",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-022.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-022-t.webp",
+    "w": 954,
+    "h": 1350
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-023",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-023.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-023-t.webp",
+    "w": 967,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-024",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-024.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-024-t.webp",
+    "w": 1200,
+    "h": 1200
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-025",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-025.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-025-t.webp",
+    "w": 1080,
+    "h": 814
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-026",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-026.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-026-t.webp",
+    "w": 1027,
+    "h": 1350
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-027",
+   "collection": "pens",
+   "title": {
+    "ar": "حلم",
+    "en": "Dream"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-027.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-027-t.webp",
+    "w": 1400,
+    "h": 986
+   },
+   "year": 2019,
+   "size": "59×42 cm",
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-028",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-028.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-028-t.webp",
+    "w": 1010,
+    "h": 1350
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-029",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-029.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-029-t.webp",
+    "w": 1400,
+    "h": 1053
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-030",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-030.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-030-t.webp",
+    "w": 1400,
+    "h": 954
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-031",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-031.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-031-t.webp",
+    "w": 1350,
+    "h": 1011
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-032",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-032.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-032-t.webp",
+    "w": 1046,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-033",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-033.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-033-t.webp",
+    "w": 1400,
+    "h": 994
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-034",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-034.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-034-t.webp",
+    "w": 1061,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-035",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-035.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-035-t.webp",
+    "w": 1049,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-036",
+   "collection": "pens",
+   "title": {
+    "ar": "عيون",
+    "en": "Eyes"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-036.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-036-t.webp",
+    "w": 1400,
+    "h": 1049
+   },
+   "year": 2019,
+   "size": "59×42 cm",
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-037",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-037.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-037-t.webp",
+    "w": 508,
+    "h": 555
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-038",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-038.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-038-t.webp",
+    "w": 1080,
+    "h": 810
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-039",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-039.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-039-t.webp",
+    "w": 1200,
+    "h": 1200
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-040",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-040.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-040-t.webp",
+    "w": 1350,
+    "h": 1012
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-041",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-041.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-041-t.webp",
+    "w": 1200,
+    "h": 1200
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-042",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-042.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-042-t.webp",
+    "w": 636,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-043",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-043.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-043-t.webp",
+    "w": 636,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-044",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-044.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-044-t.webp",
+    "w": 1080,
+    "h": 766
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-045",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-045.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-045-t.webp",
+    "w": 1400,
+    "h": 1048
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-046",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-046.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-046-t.webp",
+    "w": 1350,
+    "h": 988
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-047",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-047.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-047-t.webp",
+    "w": 636,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-048",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-048.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-048-t.webp",
+    "w": 831,
+    "h": 1080
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-049",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-049.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-049-t.webp",
+    "w": 626,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-050",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-050.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-050-t.webp",
+    "w": 803,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-051",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-051.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-051-t.webp",
+    "w": 551,
+    "h": 673
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-052",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-052.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-052-t.webp",
+    "w": 1400,
+    "h": 1252
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-053",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-053.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-053-t.webp",
+    "w": 1025,
+    "h": 855
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-054",
+   "collection": "pens",
+   "title": {
+    "ar": "ليل أزرق",
+    "en": "Blue Night"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-054.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-054-t.webp",
+    "w": 1400,
+    "h": 1331
+   },
+   "year": 2019,
+   "size": "59×42 cm",
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-055",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-055.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-055-t.webp",
+    "w": 1400,
+    "h": 1152
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "pens-056",
+   "collection": "pens",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/pens-056.webp",
+    "thumb": "/gallery/ahmad-haddad/pens-056-t.webp",
+    "w": 1400,
+    "h": 1063
+   },
+   "medium": {
+    "ar": "قلم على ورق",
+    "en": "Pen on Paper"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-001",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-001.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-001-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "600×100 cm",
+   "medium": {
+    "ar": "باستيل زيتي على ورق",
+    "en": "Oil Pastel on Paper"
+   },
+   "price": {
+    "amount": 600.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "painting-002",
+   "collection": "painting",
+   "title": {
+    "ar": "أحمد",
+    "en": "Ahmad"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-002.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-002-t.webp",
+    "w": 1400,
+    "h": 788
+   },
+   "year": 2026,
+   "size": "600×100 cm",
+   "medium": {
+    "ar": "باستيل زيتي على ورق",
+    "en": "Oil Pastel on Paper"
+   },
+   "price": {
+    "amount": 800.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "painting-003",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-003.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-003-t.webp",
+    "w": 1400,
+    "h": 926
+   },
+   "year": 2024,
+   "size": "70×118 cm",
+   "medium": {
+    "ar": "عمل رقمي",
+    "en": "Digital artwork"
+   },
+   "price": {
+    "amount": 1350.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "painting-004",
+   "collection": "painting",
+   "title": {
+    "ar": "سيد البيض",
+    "en": "Saied Al-Biyed"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-004.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-004-t.webp",
+    "w": 645,
+    "h": 1050
+   },
+   "year": 2022,
+   "size": "70×98 cm",
+   "medium": {
+    "ar": "باستيل ناعم على قماش",
+    "en": "Soft Pastel on Canvas"
+   },
+   "price": {
+    "amount": 700.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "painting-005",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-005.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-005-t.webp",
+    "w": 646,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "600×100 cm",
+   "medium": {
+    "ar": "باستيل زيتي على ورق",
+    "en": "Oil Pastel on Paper"
+   },
+   "price": {
+    "amount": 600.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "painting-006",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-006.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-006-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-007",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-007.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-007-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-008",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-008.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-008-t.webp",
+    "w": 937,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-009",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-009.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-009-t.webp",
+    "w": 1350,
+    "h": 1080
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-010",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-010.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-010-t.webp",
+    "w": 1350,
+    "h": 1080
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-011",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-011.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-011-t.webp",
+    "w": 1350,
+    "h": 954
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-012",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-012.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-012-t.webp",
+    "w": 1033,
+    "h": 1350
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-013",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-013.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-013-t.webp",
+    "w": 933,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-014",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-014.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-014-t.webp",
+    "w": 933,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-015",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-015.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-015-t.webp",
+    "w": 933,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-016",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-016.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-016-t.webp",
+    "w": 1243,
+    "h": 1080
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-017",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-017.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-017-t.webp",
+    "w": 1080,
+    "h": 808
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-018",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-018.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-018-t.webp",
+    "w": 1080,
+    "h": 805
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-019",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-019.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-019-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-020",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-020.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-020-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-021",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-021.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-021-t.webp",
+    "w": 959,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-022",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-022.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-022-t.webp",
+    "w": 959,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-023",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-023.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-023-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-024",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-024.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-024-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-025",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-025.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-025-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-026",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-026.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-026-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-027",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-027.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-027-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-028",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-028.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-028-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-029",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-029.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-029-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-030",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-030.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-030-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-031",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-031.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-031-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-032",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-032.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-032-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-033",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-033.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-033-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-034",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-034.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-034-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-035",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-035.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-035-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-036",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-036.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-036-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-037",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-037.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-037-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-038",
+   "collection": "painting",
+   "title": {
+    "ar": "burst",
+    "en": "burst"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-038.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-038-t.webp",
+    "w": 1400,
+    "h": 1050
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-039",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-039.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-039-t.webp",
+    "w": 1400,
+    "h": 1050
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-040",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-040.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-040-t.webp",
+    "w": 1400,
+    "h": 933
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-041",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-041.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-041-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-042",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-042.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-042-t.webp",
+    "w": 764,
+    "h": 1080
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-043",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-043.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-043-t.webp",
+    "w": 1080,
+    "h": 802
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-044",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-044.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-044-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-045",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-045.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-045-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-046",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-046.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-046-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-047",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-047.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-047-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-048",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-048.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-048-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-049",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-049.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-049-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-050",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-050.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-050-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-051",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-051.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-051-t.webp",
+    "w": 1276,
+    "h": 956
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-052",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-052.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-052-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-053",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-053.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-053-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-054",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-054.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-054-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-055",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-055.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-055-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-056",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-056.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-056-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-057",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-057.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-057-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-058",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-058.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-058-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-059",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-059.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-059-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-060",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-060.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-060-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-061",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-061.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-061-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-062",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-062.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-062-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-063",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-063.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-063-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-064",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-064.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-064-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-065",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-065.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-065-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-066",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-066.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-066-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-067",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-067.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-067-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-068",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-068.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-068-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-069",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-069.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-069-t.webp",
+    "w": 1024,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-070",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-070.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-070-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-071",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-071.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-071-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-072",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-072.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-072-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-073",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-073.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-073-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-074",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-074.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-074-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-075",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-075.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-075-t.webp",
+    "w": 636,
+    "h": 1024
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-076",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-076.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-076-t.webp",
+    "w": 472,
+    "h": 1024
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-077",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-077.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-077-t.webp",
+    "w": 1342,
+    "h": 959
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-078",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-078.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-078-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-079",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-079.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-079-t.webp",
+    "w": 750,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-080",
+   "collection": "painting",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-080.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-080-t.webp",
+    "w": 1280,
+    "h": 897
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-001",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-001.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-001-t.webp",
+    "w": 1049,
+    "h": 1400
+   },
+   "year": 2023,
+   "size": "30×42 cm",
+   "medium": {
+    "ar": "عمل رقمي",
+    "en": "Digital artwork"
+   },
+   "price": {
+    "amount": 500.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "digital-002",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-002.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-002-t.webp",
+    "w": 1220,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "30×42 cm",
+   "medium": {
+    "ar": "عمل رقمي",
+    "en": "Digital artwork"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "digital-003",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-003.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-003-t.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "year": 2024,
+   "size": "30×42 cm",
+   "medium": {
+    "ar": "عمل رقمي",
+    "en": "Digital artwork"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "digital-004",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-004.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-004-t.webp",
+    "w": 1049,
+    "h": 1400
+   },
+   "year": 2023,
+   "size": "30×42 cm",
+   "medium": {
+    "ar": "عمل رقمي",
+    "en": "Digital artwork"
+   },
+   "price": {
+    "amount": 600.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "digital-005",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-005.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-005-t.webp",
+    "w": 1400,
+    "h": 1260
+   },
+   "year": 2023,
+   "size": "30×42 cm",
+   "medium": {
+    "ar": "عمل رقمي",
+    "en": "Digital artwork"
+   },
+   "price": {
+    "amount": 300.0,
+    "currency": "USD"
+   },
+   "source": "canva"
+  },
+  {
+   "id": "digital-006",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-006.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-006-t.webp",
+    "w": 752,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-007",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-007.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-007-t.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-008",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-008.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-008-t.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-009",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-009.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-009-t.webp",
+    "w": 1400,
+    "h": 1260
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-010",
+   "collection": "digital",
+   "title": {
+    "ar": "مهات",
+    "en": "Mahat"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-010.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-010-t.webp",
+    "w": 1027,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-011",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-011.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-011-t.webp",
+    "w": 1400,
+    "h": 1260
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-012",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-012.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-012-t.webp",
+    "w": 1279,
+    "h": 1039
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-013",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-013.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-013-t.webp",
+    "w": 640,
+    "h": 1136
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-014",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-014.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-014-t.webp",
+    "w": 1400,
+    "h": 1049
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-015",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-015.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-015-t.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-016",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-016.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-016-t.webp",
+    "w": 968,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-017",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-017.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-017-t.webp",
+    "w": 1400,
+    "h": 1049
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-018",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-018.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-018-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-019",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-019.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-019-t.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-020",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-020.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-020-t.webp",
+    "w": 1400,
+    "h": 1138
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "digital-021",
+   "collection": "digital",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/digital-021.webp",
+    "thumb": "/gallery/ahmad-haddad/digital-021-t.webp",
+    "w": 1400,
+    "h": 1260
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "before-48-001",
+   "collection": "before-48",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/before-48-001.webp",
+    "thumb": "/gallery/ahmad-haddad/before-48-001-t.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "before-48-002",
+   "collection": "before-48",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/before-48-002.webp",
+    "thumb": "/gallery/ahmad-haddad/before-48-002-t.webp",
+    "w": 968,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "before-48-003",
+   "collection": "before-48",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/before-48-003.webp",
+    "thumb": "/gallery/ahmad-haddad/before-48-003-t.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "before-48-004",
+   "collection": "before-48",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/before-48-004.webp",
+    "thumb": "/gallery/ahmad-haddad/before-48-004-t.webp",
+    "w": 968,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "before-48-005",
+   "collection": "before-48",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/before-48-005.webp",
+    "thumb": "/gallery/ahmad-haddad/before-48-005-t.webp",
+    "w": 968,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "before-48-006",
+   "collection": "before-48",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/before-48-006.webp",
+    "thumb": "/gallery/ahmad-haddad/before-48-006-t.webp",
+    "w": 968,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "before-48-007",
+   "collection": "before-48",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/before-48-007.webp",
+    "thumb": "/gallery/ahmad-haddad/before-48-007-t.webp",
+    "w": 968,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "كولاج رقمي",
+    "en": "Digital collage"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-collage-001",
+   "collection": "painting-collage",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-collage-001.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-collage-001-t.webp",
+    "w": 1047,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-collage-002",
+   "collection": "painting-collage",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-collage-002.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-collage-002-t.webp",
+    "w": 1226,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-collage-003",
+   "collection": "painting-collage",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-collage-003.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-collage-003-t.webp",
+    "w": 1226,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-collage-004",
+   "collection": "painting-collage",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-collage-004.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-collage-004-t.webp",
+    "w": 1226,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-collage-005",
+   "collection": "painting-collage",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-collage-005.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-collage-005-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-collage-006",
+   "collection": "painting-collage",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-collage-006.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-collage-006-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "painting-collage-007",
+   "collection": "painting-collage",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/painting-collage-007.webp",
+    "thumb": "/gallery/ahmad-haddad/painting-collage-007-t.webp",
+    "w": 788,
+    "h": 1400
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-001",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-001.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-001-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-002",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-002.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-002-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-003",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-003.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-003-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-004",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-004.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-004-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-005",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-005.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-005-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-006",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-006.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-006-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-007",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-007.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-007-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-008",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-008.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-008-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-009",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-009.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-009-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-010",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-010.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-010-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-011",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-011.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-011-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-012",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-012.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-012-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-013",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-013.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-013-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-014",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-014.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-014-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-015",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-015.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-015-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-016",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-016.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-016-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-017",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-017.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-017-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-018",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-018.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-018-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-019",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-019.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-019-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-020",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-020.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-020-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-021",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-021.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-021-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-022",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-022.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-022-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-023",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-023.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-023-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-024",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-024.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-024-t.webp",
+    "w": 636,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-025",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-025.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-025-t.webp",
+    "w": 636,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-026",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-026.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-026-t.webp",
+    "w": 613,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-027",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-027.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-027-t.webp",
+    "w": 507,
+    "h": 1096
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-028",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-028.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-028-t.webp",
+    "w": 699,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-029",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-029.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-029-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-030",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-030.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-030-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-031",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-031.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-031-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-032",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-032.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-032-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-033",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-033.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-033-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-034",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-034.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-034-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-035",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-035.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-035-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-036",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-036.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-036-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-037",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-037.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-037-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-038",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-038.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-038-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-039",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-039.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-039-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-040",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-040.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-040-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-041",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-041.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-041-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-042",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-042.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-042-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-043",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-043.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-043-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-044",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-044.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-044-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-045",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-045.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-045-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-046",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-046.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-046-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-047",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-047.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-047-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-048",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-048.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-048-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-049",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-049.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-049-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-050",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-050.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-050-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-051",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-051.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-051-t.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-052",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-052.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-052-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-053",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-053.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-053-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-054",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-054.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-054-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-055",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-055.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-055-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-056",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-056.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-056-t.webp",
+    "w": 927,
+    "h": 1400
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-057",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-057.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-057-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-058",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-058.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-058-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-059",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-059.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-059-t.webp",
+    "w": 820,
+    "h": 1200
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-060",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-060.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-060-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-061",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-061.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-061-t.webp",
+    "w": 1276,
+    "h": 956
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-062",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-062.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-062-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-063",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-063.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-063-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-064",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-064.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-064-t.webp",
+    "w": 956,
+    "h": 1276
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-065",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-065.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-065-t.webp",
+    "w": 1276,
+    "h": 956
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-066",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-066.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-066-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-067",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-067.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-067-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-068",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-068.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-068-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-069",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-069.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-069-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-070",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-070.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-070-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-071",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-071.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-071-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-072",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-072.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-072-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-073",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-073.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-073-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-074",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-074.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-074-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-075",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-075.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-075-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-076",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-076.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-076-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-077",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-077.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-077-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-078",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-078.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-078-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-079",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-079.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-079-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-080",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-080.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-080-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-081",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-081.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-081-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-082",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-082.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-082-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-083",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-083.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-083-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-084",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-084.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-084-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-085",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-085.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-085-t.webp",
+    "w": 1280,
+    "h": 960
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-086",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-086.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-086-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-087",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-087.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-087-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-088",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-088.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-088-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-089",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-089.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-089-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-090",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-090.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-090-t.webp",
+    "w": 960,
+    "h": 1280
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-091",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-091.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-091-t.webp",
+    "w": 636,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  },
+  {
+   "id": "figure-drawing-092",
+   "collection": "figure-drawing",
+   "title": {
+    "ar": "بدون عنوان",
+    "en": "Untitled"
+   },
+   "image": {
+    "large": "/gallery/ahmad-haddad/figure-drawing-092.webp",
+    "thumb": "/gallery/ahmad-haddad/figure-drawing-092-t.webp",
+    "w": 1024,
+    "h": 1024
+   },
+   "medium": {
+    "ar": "اسكتش",
+    "en": "Sketch"
+   },
+   "source": "wp"
+  }
+ ],
+ "texts": {
+  "collections": {
+   "identity": {
+    "en": [
+     "Since identity became detached from its label in my consciousness, a long journey toward the meaning of belonging began. As soon as I find it, I kick it away only to chase after it again. In those few moments of encounter, the fifteen-year-old Ahmad gazes back at me, manifesting in various forms to claim a vast portion of the answer to: \"Who am I?"
+    ]
+   },
+   "ultra-reality": {
+    "en": [
+     "During the transition between high school and university, I was deeply influenced by both Western and Eastern existentialist thought—pursuing it through formal study and personal contemplation. While I have since moved beyond that phase, it left a lasting imprint on my perception of the world, the individual, and the collective.\nIt revealed to me the profound fragility of boundaries: the lines between the individual, the subjective, the group, and even the species. Art allows me to embody this organic intersection between the human being and their senses, their thoughts, their environment, and the Other."
+    ]
+   },
+   "the-feminine": {
+    "en": [
+     "\"In her movement, we find the rhythm of life. The feminine form has the literal power to dissolve time, revealing the fine details that make our world whole. I create because I believe humanity speaks through her، whispering the secrets to a more beautiful existence. Join the conversation\n\"In her movement, we find the rhythm of life. The feminine form has the literal power to dissolve time, revealing the fine details that make our world whole. I create because I believe humanity speaks through her—whispering the secrets to a more beautiful existence. Join the conversation"
+    ]
+   },
+   "communication": {
+    "en": [
+     "The Other is the world of possibility that exists beyond the self. My work explores the vital connection between the feminine and the masculine—where individual boundaries dissolve to create something greater. Through this union, life finds its rhythm, and time begins to fade. I believe that in this shared movement, we discover the true path to a more beautiful and harmonious world."
+    ]
+   },
+   "baseera": {
+    "en": [
+     "Sometimes, we don’t realize we’re blindfolded, and we follow what we see.",
+     "Sometimes we don’t see through our eyes, we could see throgh our guts, feelings, memories, scent;",
+     "something beautiful, ugly or painful.",
+     "We don’t realize that vision dissapears only when prevision is complete, or completely gone."
+    ]
+   },
+   "pens": {
+    "ar": [
+     "في موروثي الديني أن الله خلق القلم كأول المخلوقات وقال له: “اكتب”. ربما أثرت هذه العبارة كثيرًا على طفولتي، إذ للقلم هيبة كبيرة رغم توفره في كل مكان، إلا أنه في مدارسنا لا يمكن استخدام القلم حتى تبلغ 10 سنوات. حينها، تُترك قلم الرصاص ويُسمح لك باستخدام القلم.",
+     "إنه الأداة التي تسجل كل حركة بسيطة تقوم بها، ولا يمكن محو أخطائك بسهولة كما تفعل مع قلم الرصاص.",
+     "هذا الحضور المهيب للقلم، رغم بساطته، ربما غرس فيّ، أنا وجيلي، شعور الخوف من الخطأ. هذه هي حياة البالغين، كل شيء محسوب بدقة.",
+     "الغريب أنني أجد نفسي، عندما أستشيط غضبًا، أبحث عن القلم وأشخبط بقوة على الأوراق، شاعراً بشيء يخرج من خلال هذه الشخبطة.",
+     "ومع الوقت، وعندما أحببت نفسي أكثر، أصبحت أرى في هذه العملية ميزة أحبها: فالقلم يسجل كل تفصيلة صغيرة شعرت بها لحظة الرسم، خالقًا سجلاً دقيقًا عن مشاعري وكيف تكونت وإلى أين تذهب، ولا يمكن لتلك العشوائية أن تتكرر.",
+     "إن السماح لنفسي بالشخبطة بالقلم الذي يجب ألا نخطئ به هو شعور إبداعي مليء بالراحة والحرية.",
+     "كما أن القلم يندمج معي بطريقة عفوية جدًا، بحيث يخلق فوضى عارمة يقودها شعور، فتظهر لوحة تسجل أعماقي كما هي.",
+     "أصاب بالدهشة في كل مرة أرفع فيها يدي عن القلم، لأتفاجأ بما يوجد داخلي وكيف أرى نفسي والعالم.",
+     "أما القلم الأزرق الجاف فهو الأحب إلى قلبي، والأكثر غموضًا ودهشة بالنسبة لي. إذ أن هذا اللون السحري هو تجسيد للون مادة الخلق والعدم في وعيي، وليس مصادفة أن يكون تمامًا بهذه الدرجة من الزرقة السحرية."
+    ],
+    "en": [
+     "In my religious heritage, it is said that God created the pen as the first of creations and told it to “write.” This phrase may have greatly influenced my childhood, as the pen holds a significant aura despite being available everywhere. However, in our schools, you cannot use the pen until you reach the age of 10. At that point, you leave the pencil behind and are allowed to use the pen.",
+     "It is the tool that records every simple movement you make, and you cannot easily erase your mistakes as you do with a pencil.",
+     "This majestic presence of the pen, despite its simplicity, may have instilled in me, and my generation, a fear of making mistakes. This is the life of adults: everything is calculated precisely.",
+     "Strangely, I find that when I become furious, I search for the pen and scribble forcefully on the paper, feeling something emerge through the scribbling.",
+     "Over time, as I grew to love myself more, I began to see this process as a feature I cherish: the pen records every small detail I felt at the moment of drawing, creating an accurate record of my emotions, how they formed, and where they go, and this randomness cannot be repeated.",
+     "Allowing myself to scribble with the pen that we should not err with is a creative feeling filled with comfort and freedom.",
+     "Additionally, the pen merges with me in a very spontaneous way, creating a chaotic mess led by emotion, resulting in a canvas that records my depths as they are.",
+     "I am astonished every time I lift my hand from the pen, amazed at what is inside me and how I perceive myself and the world.",
+     "As for the blue ballpoint pen, it is the dearest to my heart and the most mysterious and astonishing to me. This magical color embodies the hue of the material of creation and nothingness in my consciousness, and it is no coincidence that it is exactly this shade of magical blue."
+    ]
+   },
+   "painting": {
+    "en": [
+     "All the paintings on the earth are pre-drawn.. A cloud resides in the sky and writes for itself the necessary events to create it.. It looks at you as you fulfill its purpose until it is satisfied with you and is created through you, and then after days, or maybe seconds, it begins its own journey, which often does not include you.",
+     "الاسم (اختياري).\n\n \n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t \n\t\n\n\n\n\nالبريد الإلكتروني\n\n \n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t \n\t\n\n\n\n\nشاركني شعورك وأفكارك\n\n \n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\n\n\n\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t إرسال الملاحظاتنموذج الإرسال\n\t\t\n\t\t\n\t\t\nΔ\ndocument.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() );"
+    ]
+   },
+   "before-48": {
+    "en": [
+     "I believe that anything that can be imagined can be achieved, and vice versa. I’ve been thinking about what Palestine would look like without conflict, and in my research, I came across some photographs of Palestine taken by non-local photographers who had a colonial perspective. But what really caught my attention was the work of Khalil Raad, a Palestinian photographer who captured various aspects of people’s lives in Palestine. There was one portrait in particular that stood out to me",
+     "a joyful woman carrying a child. It made me question the belief that childbirth in post-Nakba Palestine became a form of resistance. These photos showed me that the people of Palestine before the Nakba truly loved life.",
+     "I also want to mention the significance of the Mount of Olives, a holy site in Jerusalem that is revered in Islam, Judaism, and Christianity. It added a spiritual and historical dimension to my perception of Palestine. But I wanted to go even further and explore different dimensions of the artwork. That’s when I found a photo of Damascus Gate, an important entrance to Jerusalem with bustling markets and cultural significance. It added another layer of representation.",
+     "Putting all these elements together, I can imagine a Palestine without conflict or bloodshed. It’s a place where people cherish life, where spirituality and history intersect, and where cultural diversity thrives at every corner."
+    ]
+   },
+   "figure-drawing": {
+    "en": [
+     "Keep your Hand Warm"
+    ]
+   }
+  },
+  "about": {
+   "bio_en": [
+    "Ahmad Haddad (b.1995, Madinah) is a Saudi visual artist, writer, and certified visual arts educator based in Riyadh.\nHe uses the pen as his primary medium to construct visual dialogues exploring the body, identity, and cultural boundaries.\nHis practice spans drawing, digital collage, mixed media, and performance, informed by academic backgrounds in psychology, landscape architecture, and marketing.\n\nHaddad has exhibited in over 25 national and international shows, including The Lost Other in Paris (2025), Delicacy of Dualities in Riyadh (2024), Sindbad: I See the Land in Jeddah (2023), Symposium in Madinah (2023), and his solo exhibition Reflection in Jeddah (2020).\n\nHe has collaborated with major institutions such as Misk Art Institute, Misk Global Forum, Riyadh Art, and the Visual Arts Commission.\nHe participated twice in the Intermix Residency, first in Diriyah (2024) where he developed a research-based project on the boundaries of beauty in Eastern masculinity, and later in Paris (2025) exploring the impact of traditional clothing on bodily and internal movement.\n\nFounder of Haddad Studio in Riyadh’s JAX District, he has led over 120 workshops and art programs across 16 Saudi cities, actively contributing to a vibrant and evolving contemporary art scene."
+   ],
+   "statement_en": [
+    "I work through digital collage, pen drawing, mixed media, and live performance to make the unseen visible and to reimagine familiar forms.\nMy practice centers on dynamic line, intuitive mark-making, and the search for the hidden form before it appears.\n\nI combine the body, text, Quranic symbols, geometric structures, and subconscious gestures to construct spatial narratives shaped by contemplation, Saudi culture, and Hijazi memory. My training in anatomy and color theory, alongside yoga, informs my understanding of the body as a living archive that carries emotional trace and movement.\n\nMy work often expands into participatory art, where yearly public interactions generate material for emotional mapping of people and places. This approach informs long-term research into movement, traditional dress, and identity—developed through residencies at Intermix (Diriyah & Paris) and the Misk Art Institute.\n\nThrough these explorations, I investigate how personal and collective memory shape space, and how cities move through the bodies that inhabit them."
+   ],
+   "cv_en": [
+    "Solo Exhibitions\n2018 – Azraq, Ash Café, Jeddah, Saudi Arabia\n2020 – Reflection, Azur Gallery, Jeddah, Saudi Arabia\n\nSelected Group Exhibitions \n2023 – Sindbad: I See the Land, Jeddah, Saudi Arabia\n2024 – Delicacy of Dualities, Riyadh, Saudi Arabia\n2025 – The Nest, Al Riwaq Art Space, Manama, Bahrain\n2025 – The Lost Other, Paris, France\n\nResidencies\n2024 – Intermix Residency, Diriyah – JAX, Saudi Arabia\n2025 – Misk Art Residency — Cycle 10, Riyadh, Saudi Arabia\n2025 – Intermix Residency, POUSH, Paris, France\n\nSymposium\n2023 – Madinah Arts Symposium, Madinah, Saudi Arabia (Artist and Art Director)\n\nInstitutional & Professional Collaborations\n2018–2020 – Art Director & Art Teacher, Abdulraouf Khalil Museum, Jeddah\n2022–2023 – Art Guide, Fame: Andy Warhol Exhibition, AlUla\n2022–2023 – Contracted Art Educator, Riyadh Art / Noor Riyadh / Hayy Jameel, Riyadh\n2023 – Contracted Instructor, SYNC School, Egypt\n2023–2024 – Jury Member & Visual Arts Track Leader, Cultural Skills Competition, Ministry of Education\n2025 – Art Instructor, Misk Global Forum, Riyadh\n2026 – Architectural Collage Workshop Instructor, Red Sea Museum\n2026 – Painting Collage Portrait Instructor, ATHR Foundation\n\nCommunity & Artistic Initiatives\n2019–2022 – Founder of DaBlueHands Collective (Notable events: Yalla Narsom, Critical Reflection Circle, Surreal Portraiture Workshop)\n2023–Present – Founder of Haddad Studio, JAX District, Riyadh\n\nLong-term Projects\n2020–2023 – Your Artistic Reflection\n2024–Ongoing – Traditional Dress and Movement – exploring Aqal as a symbol",
+    "Private and Public Collections\nAzar Art Center, Jeddah\nMadinah Art Center, Madinah\nIndividual Collecters from , Jeddah ,Riyadh, USA \n\nSelected Workshops & Courses Delivered\nOver 2400+ training hours since 2019 across 16 Saudi cities\nTaJassid: Art healing through expressive line tools\nSurreal Portraiture Workshop\nDigital Collage Workshop\nAnatomy in Art Course\n\nSelected Talks & Public Engagements\n2021 – How to Market Yourself as an Artist, Princess Nourah University, Riyadh\n2022 – Artist Study: Rembrandt, Art Edge Training Center, Jeddah\n2024 – Your Future Features, Misk Global Forum, Riyadh\n\n Collaborative Art Projects\n2022 – Playback 80s, in direct collaboration with artist Nashmi and DJ Raag, Jeddah\n\nSelected Education & Certifications\n2008–2014 – Studied and practiced Physiognomy\n2013 – Certified Trainer by the Canadian Board and Noble Center, Jeddah\n2013–2020 – King Abdulaziz University, Jeddah, Saudi Arabia\n Studied Landscape Architecture ,Psychology- Majored in Marketing\n2022–2023 –  partnership with Riyadh Art\n2022 – Artist Statement Masterclass, Diriyah Contemporary Art Biennale, Saudi Arabia\n2023 – Mentorship Program, Visual Arts Commission, Riyadh\n2023 – Mixed Media Masterclass, Misk Art Institute, Riyadh\n2024 – Color Theory & Pigment Mixing Masterclass, Misk Art Institute, Riyadh\n2025 – Art Economy, Heartline, POUSH, Paris\nCompleted over 12 courses on Udemy, including:\n The Art & Science of Figure Drawing, Dynamic Gesture, and Shading\n\nPublications\n2020 – Rwahil Podcast\n2021 – TV Interview, SBC – Sa’at Shabab\n2022 – Articale :Emotional Art feature, Arab News\n2024 – Literary piece about artwork Kobart, written by artist/actor Ahmad Salam"
+   ],
+   "bio_ar": [
+    "أحمد حداد فنان بدوام كامل وكاتب سعودي، صاحب رحلة تشافي فنية، من مواليد المدينة المنورة ، 1995 وسيلته المفضلة، القلم الأزرق ، الذي يستخدمه لخلق خطوط ديناميكية في أعماله، حيث يلتقط جوهر الجسد البشري. ويدمج معه رموز سحرية من ثقافة الشرق الأوسط يكمن تركيزه في التقاط الواقع الغير ملموس للحاضر والماضي من خلال الرسم والكولاج الرقمي والكتابة. كما أنه يستكشف حدود الجسد البشري في الفن وخارج الفن ، ايماناً منه بأنها انعكاس للحدود الداخلية داعيا إلى الإمكانات المحتملة خلف التجاوز ."
+   ],
+   "statement_ar": [
+    "الحدود ليست مجرد خط هي مدى إشعاعي يتكثف في خط، لذا تتمحور أعمالي حول الخطوة الثالثة خلف الحدود بجميع أشكالها الملموسة والغير ملموسة إيمانًا مني بأن الخطوة الأولى تحمل أثر المجتمع والخطوة الثانية نكران لهذا المعتقد.",
+    "أما الخطوة الثالثة فهي صادقة وحرة وعفوية تماما وفي هذه الخطوة تتجلى الروحانية، الفردية، والسعادة الغامرة .. وفيها نقطة الاتصال بالطبيعة داخلنا التي تقودنا للمطلق خارجنا، مزينة بلمحات من إرثنا المعرفي.الحدود ليست مجرد خط هي مدى إشعاعي يتكثف في خط، لذا تتمحور أعمالي حول الخطوة الثالثة خلف الحدود بجميع أشكالها الملموسة والغير ملموسة إيمانًا مني بأن الخطوة الأولى تحمل أثر المجتمع والخطوة الثانية نكران لهذا المعتقد."
+   ]
+  }
+ }
+}

@@ -1,0 +1,133 @@
+@page { size: 170mm 240mm; margin: 0 }
+:root{
+  --blue:#2733a6; --ink:#151515; --grey:#7c7c80; --red:#c5302a;
+  --lh:7mm; --gap:5.5mm;
+  --outer:17mm; --inner:21mm; --top:21mm; --tbh:193mm;
+}
+*{ box-sizing:border-box }
+html,body{ margin:0; padding:0; background:#fff }
+body{ font-family:'Crimson Pro',serif; color:var(--ink); -webkit-print-color-adjust:exact; print-color-adjust:exact;
+      font-kerning:normal; text-rendering:geometricPrecision }
+.page{ width:170mm; height:240mm; position:relative; overflow:hidden; break-after:page; page-break-after:always; background:#fff }
+.page:last-child{ break-after:auto; page-break-after:auto }
+/* right-hand page (even numbers, Arabic side): gutter on the left */
+.page.R .tb, .page.R .box{ left:var(--inner); right:var(--outer) }
+.page.L .tb, .page.L .box{ left:var(--outer); right:var(--inner) }
+.tb{ position:absolute; top:var(--top); height:var(--tbh) }
+.box{ position:absolute }
+.ar{ font-family:'Amiri','Crimson Pro',serif; direction:rtl; text-align:right; font-size:12.9pt; line-height:var(--lh) }
+.en{ font-family:'Crimson Pro',serif; direction:ltr; text-align:left; font-size:10.9pt; line-height:var(--lh); font-weight:400 }
+.en i{ font-style:italic }
+.sans{ font-family:'IBM Plex Sans Arabic','IBM Plex Sans',sans-serif }
+/* ---------- flows ---------- */
+.row{ position:relative; overflow:visible }
+.row.line > div{ padding-inline-start:1.7em; text-indent:-1.7em }
+.row.note > div{ font-size:.82em; color:#444; padding-inline-start:0 }
+.row.note .ar{ font-size:10.4pt } .row.note .en{ font-size:9pt }
+.row.date > div{ color:var(--grey); font-size:.8em }
+.row.para > div{ text-indent:0 }
+.row.para .ar{ text-align:justify; text-align-last:right }
+.row.para .en{ text-align:left; hyphens:manual }
+.row.sep{ display:flex; align-items:center }
+.row.sep svg{ display:block }
+.page.R .row.sep{ justify-content:flex-start; direction:rtl }
+.airy{ --lh:7.7mm }
+.meas{ position:absolute; left:-400mm; top:0; visibility:hidden }
+/* ---------- folio ---------- */
+.folio{ position:absolute; bottom:11.5mm; font:400 6.8pt/1 'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif; color:var(--grey); letter-spacing:.05em; white-space:nowrap }
+.page.R .folio{ right:var(--outer); direction:rtl; font-family:'IBM Plex Sans Arabic','IBM Plex Sans',sans-serif; font-size:7.4pt; letter-spacing:0 }
+.page.L .folio{ left:var(--outer) }
+.folio b{ font-weight:500; color:var(--ink) }
+.folio .rt{ margin-inline-start:2.6mm }
+/* ---------- plates ---------- */
+.plate{ position:absolute; top:19mm; bottom:28mm; left:15mm; right:15mm; display:flex; align-items:center; justify-content:center; margin:0 }
+.plate img{ display:block; max-width:100%; max-height:100%; object-fit:contain }
+.plate.m img{ max-width:112mm; max-height:150mm }
+.plate.s img{ max-width:66mm; max-height:86mm }
+.plate.xs img{ max-width:42mm; max-height:56mm }
+.plate.low{ align-items:flex-end; padding-bottom:14mm }
+.plate.high{ align-items:flex-start; padding-top:10mm }
+.tail{ position:absolute; bottom:0; left:0; right:0; display:flex; justify-content:center; align-items:flex-end; margin:0 }
+.tail img{ display:block; object-fit:contain }
+.cap{ position:absolute; bottom:11.5mm; font:400 6.8pt/1.3 'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif; color:var(--grey); white-space:nowrap }
+.page.R .cap{ left:var(--inner); direction:rtl; font-family:'IBM Plex Sans Arabic'; font-size:7.4pt }
+.page.L .cap{ right:var(--inner) }
+/* ---------- poem title page ---------- */
+.ptitle{ top:86mm; text-align:center }
+.ptitle .t-ar{ font:700 25pt/1.55 'Amiri',serif; direction:rtl; color:var(--ink) }
+.ptitle .t-ar.num{ font-size:40pt; color:var(--blue) }
+.ptitle .t-en{ font:italic 400 14.5pt/1.35 'Crimson Pro',serif; margin-top:3.5mm; color:#2b2b2b }
+.ptitle .first{ font:400 11pt/1.6 'Amiri'; direction:rtl; color:var(--grey); margin-top:2mm }
+.ptitle .first-en{ font:italic 400 9.6pt/1.4 'Crimson Pro'; color:var(--grey); margin-top:1mm }
+.ptitle .st{ margin:9mm auto 0; display:block }
+.pdate{ bottom:30mm; text-align:center; font:400 7pt/1.5 'IBM Plex Sans Arabic','IBM Plex Sans',sans-serif; color:var(--grey); letter-spacing:.06em }
+.pdate span{ margin:0 1.6mm }
+/* ---------- chapter opener ---------- */
+.chap .no{ top:58mm; font:500 8pt/1 'IBM Plex Sans Arabic','IBM Plex Sans',sans-serif; color:var(--blue); letter-spacing:.18em }
+.chap .ct{ top:68mm }
+.chap.R .no, .chap.R .ct, .chap.R .yrs, .chap.R .life{ direction:rtl; text-align:right }
+.chap .ct.ar{ font:700 30pt/1.5 'Amiri',serif }
+.chap .ct.en{ font:400 23pt/1.25 'Crimson Pro',serif; font-style:italic; top:70mm }
+.chap .yrs{ top:128mm; font:400 8.4pt/1 'IBM Plex Sans Arabic','IBM Plex Sans',sans-serif; color:var(--grey); letter-spacing:.12em }
+.chap .thread{ position:absolute; top:140mm; left:0; width:170mm }
+.chap .life{ top:152mm; font:400 8.3pt/1.75 'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif; color:#444 }
+.chap.R .life{ font:400 9pt/1.9 'IBM Plex Sans Arabic','IBM Plex Sans',sans-serif }
+.chap .life b{ font-weight:500; color:var(--blue); margin-inline-end:2mm }
+.chap .life i{ font-style:italic }
+/* ---------- front matter ---------- */
+.center{ text-align:center }
+.half .h-ar{ top:92mm; font:700 15pt/1.6 'Amiri'; direction:rtl; text-align:center }
+.half .h-en{ top:104mm; font:italic 400 10.5pt/1.4 'Crimson Pro'; text-align:center; color:#333 }
+.tp .author-ar{ top:44mm; font:400 13pt/1.4 'Amiri'; direction:rtl; text-align:center; letter-spacing:0 }
+.tp .author-en{ top:52mm; font:400 8pt/1.4 'IBM Plex Sans'; text-align:center; letter-spacing:.22em; text-transform:uppercase; color:#333 }
+.tp .title-ar{ top:82mm; font:700 34pt/1.5 'Amiri'; direction:rtl; text-align:center }
+.tp .title-en{ top:124mm; font:italic 400 17pt/1.3 'Crimson Pro'; text-align:center }
+.tp .sub{ top:146mm; text-align:center; font:400 8pt/1.9 'IBM Plex Sans Arabic','IBM Plex Sans'; color:var(--grey); letter-spacing:.08em }
+.tp .thread{ position:absolute; top:138mm; left:55mm }
+.tp .pub{ bottom:26mm; text-align:center; font:400 8pt/1.8 'IBM Plex Sans Arabic','IBM Plex Sans'; letter-spacing:.1em; color:#333 }
+.small-ar{ font:400 9.6pt/1.95 'IBM Plex Sans Arabic','IBM Plex Sans'; direction:rtl; text-align:right; color:#333 }
+.small-en{ font:400 8.3pt/1.75 'IBM Plex Sans'; color:#333 }
+.epi-ar{ top:92mm; font:400 17pt/1.9 'Amiri'; direction:rtl; text-align:center }
+.epi-en{ top:120mm; font:italic 400 12pt/1.6 'Crimson Pro'; text-align:center; color:#333 }
+.epi-src{ top:140mm; text-align:center; font:400 7pt/1.8 'IBM Plex Sans Arabic','IBM Plex Sans'; color:var(--grey); letter-spacing:.06em }
+.h-sec{ top:30mm; font:500 8pt/1 'IBM Plex Sans Arabic','IBM Plex Sans'; letter-spacing:.2em; color:var(--blue) }
+.page.R .h-sec{ direction:rtl; text-align:right; letter-spacing:.04em; font-size:9.5pt }
+.toc{ top:52mm }
+.toc .it{ display:flex; align-items:baseline; gap:3mm; margin-bottom:3.1mm }
+.toc .it .n{ flex:none; width:7mm; font:400 7.4pt 'IBM Plex Sans','IBM Plex Sans Arabic'; color:var(--blue) }
+.toc .it .t{ flex:1 }
+.toc .it .p{ flex:none; font:400 7.6pt 'IBM Plex Sans','IBM Plex Sans Arabic'; color:var(--grey) }
+.toc.ar{ direction:rtl } .toc.ar .t{ font:400 13pt/1.5 'Amiri' } .toc.ar .t small{ font:400 7.6pt 'IBM Plex Sans Arabic'; color:var(--grey); margin-inline-start:2mm }
+.toc.en .t{ font:400 11.4pt/1.5 'Crimson Pro' } .toc.en .t small{ font:400 7pt 'IBM Plex Sans'; color:var(--grey); margin-inline-start:2mm; letter-spacing:.05em }
+.toc .it.sub{ margin-bottom:1.2mm } .toc .it.sp{ margin-top:5mm }
+/* ---------- back matter ---------- */
+.idx{ top:44mm; bottom:24mm; position:absolute }
+.idx .it{ display:flex; align-items:baseline; gap:2.5mm; border-bottom:.15mm solid #ddd; padding:1.05mm 0 }
+.idx .it .t{ flex:1 } .idx .it .d,.idx .it .p{ flex:none; font:400 6.9pt 'IBM Plex Sans','IBM Plex Sans Arabic'; color:var(--grey) }
+.idx .it .p{ width:8mm; text-align:end; color:var(--ink) }
+.idx.ar{ direction:rtl } .idx.ar .t{ font:400 11.4pt/1.35 'Amiri' } .idx.ar .d{ font-size:7.6pt } .idx.ar .p{ font-size:7.6pt }
+.idx.en .t{ font:400 9.9pt/1.35 'Crimson Pro' }
+.idx .grp{ font:500 7pt/1 'IBM Plex Sans','IBM Plex Sans Arabic'; color:var(--blue); letter-spacing:.12em; margin:4mm 0 1.4mm }
+.idx .grp:first-child{ margin-top:0 }
+.idx.ar .grp{ letter-spacing:0; font-size:8pt }
+.works{ position:absolute; top:44mm; bottom:22mm; display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:35.5mm; gap:3mm 4mm; direction:rtl }
+.page.L .works{ direction:ltr }
+.works .w{ display:flex; flex-direction:column; align-items:center; justify-content:flex-end; min-width:0 }
+.works .w .im{ flex:1; min-height:0; width:100%; display:flex; align-items:center; justify-content:center }
+.works .w img{ max-width:100%; max-height:25mm; object-fit:contain }
+.works .w .c{ font:400 5.9pt/1.35 'IBM Plex Sans Arabic','IBM Plex Sans'; color:#444; text-align:center; margin-top:1mm; height:6.4mm; overflow:hidden; width:100% }
+.works .w .c b{ font-weight:500; color:var(--blue) }
+.prosey{ top:44mm }
+.prosey.ar p{ font:400 11.6pt/6.5mm 'Amiri'; direction:rtl; text-align:justify; margin:0 0 3.2mm }
+.prosey.en p{ font:400 10pt/5.6mm 'Crimson Pro'; margin:0 0 2.6mm; text-align:left }
+.prosey h4{ font:500 7pt/1 'IBM Plex Sans','IBM Plex Sans Arabic'; color:var(--blue); letter-spacing:.14em; margin:5mm 0 2mm; text-transform:uppercase }
+.prosey.ar h4{ letter-spacing:0; font-size:8.4pt; direction:rtl }
+.cv{ font:400 7.6pt/1.6 'IBM Plex Sans'; color:#333 } .cv div{ display:flex; gap:3mm } .cv div b{ flex:none; width:15mm; font-weight:500; color:var(--blue) }
+.gloss p{ font:400 8.9pt/4.7mm 'Crimson Pro' !important; margin:0 0 1.5mm !important } .gloss p b{ font-weight:600 }
+.colo{ bottom:30mm }
+.penpage .lbl-ar{ top:30mm; text-align:center; font:400 11pt 'Amiri'; direction:rtl; color:var(--grey) }
+.penpage .lbl-en{ top:37mm; text-align:center; font:italic 400 8.6pt 'Crimson Pro'; color:var(--grey) }
+.penpage .ed{ bottom:28mm; display:flex; justify-content:space-between; font:400 7.4pt/1.8 'IBM Plex Sans Arabic','IBM Plex Sans'; color:#333 }
+.penpage .ed .ln{ display:inline-block; width:16mm; border-bottom:.2mm solid #555; margin:0 1.5mm; height:3mm }
+.proof{ position:absolute; top:9mm; font:400 5.6pt 'IBM Plex Sans'; color:#b9b9bd; letter-spacing:.16em }
+.page.L .proof{ left:var(--outer) } .page.R .proof{ right:var(--outer) }

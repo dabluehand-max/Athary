@@ -19,7 +19,7 @@ You are continuing a book project for Ahmad Haddad: visual artist and writer, fo
 - The books must be **art books, not documentation**: images filling the page, texts shown in an artistic way. He asked for references on how images sit on the page and how text is displayed.
 - Earlier answers: primary goal = a limited-edition artist's book (numbered, signed, the book itself an artwork). Secondary = a product the public can buy. Language = fully bilingual, every text in Arabic and English.
 
-PaperBack facts found so far: organised by the Diriyah Biennale Foundation at JAX District. Editions: 1–3 Nov 2024, 6–8 Nov 2025, 3–5 Dec 2026 (23 organisations from 19 countries). No call for 2027 was found. How individual artists get a table is not yet known: ask the organisers. Sources: [Arab News](https://www.arabnews.pk/saudi-arabia/third-paperback-art-book-fair-returns-to-diriyah-3007836), [Sabq](https://sabq.org/article/مؤسسة-بينالي-الدرعية-تطلق-الدورة-الثالثة-من-معرض-الكتب-الفنية-paperback-في-ديسمبر-2026), [Al-Eqtisadiah](https://www.aleqt.com/الأخبار/بينالي-الدرعية-تعلن-عن-معرض-الكتب-الفنية-بمشاركة-23-جهة-من-19-دولة-16776), [Saudi Gazette](https://saudigazette.com.sa/article/646209/SAUDI-ARABIA/Diriyah-Biennale-Foundation-launches-first-PaperBack-ndash-Art-Book-Fair-in-Saudi-Arabia).
+PaperBack facts found so far: organised by the Diriyah Biennale Foundation at JAX District. Editions: 1–3 Nov 2024, 6–8 Nov 2025, 3–5 Dec 2026 (23 organisations from 19 countries). No dates for a fourth edition were found. No open call, application form, fee or table size was found for any edition: exhibitors look selected by the Foundation's own team, and they are publishers, bookshops and collectives rather than single artists. See "Fairs" near the end of this file for the ways in. Sources: [Arab News](https://www.arabnews.pk/saudi-arabia/third-paperback-art-book-fair-returns-to-diriyah-3007836), [Sabq](https://sabq.org/article/مؤسسة-بينالي-الدرعية-تطلق-الدورة-الثالثة-من-معرض-الكتب-الفنية-paperback-في-ديسمبر-2026), [Al-Eqtisadiah](https://www.aleqt.com/الأخبار/بينالي-الدرعية-تعلن-عن-معرض-الكتب-الفنية-بمشاركة-23-جهة-من-19-دولة-16776), [Saudi Gazette](https://saudigazette.com.sa/article/646209/SAUDI-ARABIA/Diriyah-Biennale-Foundation-launches-first-PaperBack-ndash-Art-Book-Fair-in-Saudi-Arabia).
 
 ## Decisions already made
 
@@ -210,8 +210,67 @@ Also: تُركت هذه الصفحة للقلم
 
 From the first research pass (specs partly unverified: check before quoting them to anyone): Leonard Cohen, *Book of Longing* (poems with his own drawings); John Berger, *Bento's Sketchbook* (Verso); the Kamal Boullata volumes (Hirmer); Khatt Books (17 × 24 cm bilingual formats); Phaidon Contemporary Artists series; *Desert of Pharan* (Lars Müller); Irma Boom's *Sheila Hicks: Weaving as Metaphor*; Jörg Colberg on sequencing. Press profile of Ahmad: [Arab News](https://www.arabnews.pk/node/2613556/saudi-arabia).
 
-A second pass, on art-book layout (full-bleed images, text as image, bilingual Arabic/Latin handling) and on how PaperBack participation works, was still running when this file was written. If the section below is empty, redo that search from the laptop, where pages can be opened directly.
+### Second pass: layout references, fairs, pricing
 
-### Layout references (second pass)
+How far to trust this: the cloud session could run searches but could not open most pages. Everything below was read in a search-result extract of the page cited, not in the page itself, unless marked *(inference)*, which means it is a guess. Open the pages from the laptop before any of it is quoted to Ahmad as fact or acted on, especially dates.
 
-_pending_
+**Books to look at, and what each does on the page**
+
+Arabic and bilingual:
+- Etel Adnan, *The Arab Apocalypse* (Post-Apollo 1989; Litmus reprint). 59 poems with her hand-drawn signs set alongside the type; she called them "an excess of emotion". [Litmus](https://litmuspress.org/product/the-arab-apocalypse/)
+- Etel Adnan's leporellos: accordion books, e.g. *Kalimat II*, 25.1 × 12.4 cm closed, 444 cm open. [Galerie Lelong](https://galerielelong.com/content/feature/1928/artworks-21619-etel-adnan-kalimat-ii-2015)
+- Rachid Koraïchi / Mahmoud Darwish / Hassan Massoudy, *A Nation in Exile* (Darat al Funun 1997). Each calligraphy leaf faces an etching leaf: poem and image as equal pages. [British Museum](https://www.britishmuseum.org/collection/object/W_2016-6059-8-b)
+- Dia al-Azzawi's *dafatir*, collected in *A Picture of Poetry* (Skira 2023, 240 × 325 mm). Hand-painted books where the painting does not illustrate the poem. [Ashmolean](https://shop.ashmolean.org/products/a-picture-of-poetry-azzawi)
+- Ibrahim El-Salahi, *Prison Notebook* (MoMA / Sharjah Art Foundation 2018). Facsimile of a notebook of ink drawings with Arabic prose and poetry; the English translation sits apart from the facsimile. [Artbook](https://www.artbook.com/9781633450554.html)
+- Survey: Venetia Porter, *Artists Making Books: Poetry to Politics* (British Museum 2023). [The Art Newspaper](https://www.theartnewspaper.com/2023/11/07/paper-politics-and-poetry-why-artists-books-from-the-middle-east-north-africa-and-south-asia-deserve-a-closer-look)
+
+International:
+- Louise Bourgeois, *The Insomnia Drawings* (Scalo 2000, two volumes). Volume I shows all 220 sheets, both sides, at 95% of real size and nothing else; every word of text is in volume II. [Hauser & Wirth](https://shop.hauserwirth.com/products/insomnia-drawings/)
+- William Kentridge, *Waiting for the Sibyl* (Walther König 2020). Drawings on found pages, fragments of text treated as images. [Books On Books](https://books-on-books.com/2021/07/23/books-on-books-collection-william-kentridge/)
+- Anne Carson, *Nox* (New Directions 2010). One continuous accordion in a box, a facsimile of a handmade notebook.
+- Dayanita Singh, *Museum Bhavan* (Steidl 2017). A box of nine small accordion books that open into an exhibition; each box in a different cloth. [Steidl](https://steidl.de/Books/Museum-Bhavan-1423374648.html)
+- Sophie Calle, *Take Care of Yourself* (Actes Sud 2007). Smaller booklets bound inside the main book. [Artbook](https://artbook.com/9782742768936.html)
+- Raymond Pettibon, *Homo Americanus* (David Zwirner Books 2016). A zine bound in on rough, yellowed stock: the paper changes mid-book. [David Zwirner Books](https://davidzwirnerbooks.com/product/raymond-pettibon-homo-americanus)
+- Roni Horn, *Another Water* (Steidl 2011). 47 double-page images with numbered footnotes. [Steidl](https://steidl.de/Books/Another-Water-0314323539.html)
+- Christopher Wool, *Black Book* (1989, 58.4 × 40.6 cm). One word-painting per full sheet: text as poster. Edition of 350, signed. [MoMA](https://www.moma.org/collection/works/10397)
+- Henri Michaux, *Mouvements* (Gallimard 1951). 64 ink signs come before, interrupt and close a single poem. [Cerise Press](https://www.cerisepress.com/02/06/on-michauxs-movements)
+
+Not found: specs for Twombly facsimiles, Kayfa ta trim size, anything usable on Hassan Sharif's books.
+
+**Principles**
+- Johanna Drucker: an artist's book "integrates the formal means of its realization and production with its thematic or aesthetic issues". The form has to mean something (here: the thread, the pen, the blue). [Monoskop PDF](https://www.monoskop.org/images/9/9c/Drucker_Johanna_The_Century_of_Artists_Books_1995.pdf)
+- Ulises Carrión: "A book is a sequence of spaces." [MIT Press Reader](https://thereader.mitpress.mit.edu/the-new-art-of-making-books-on-bookworks)
+- Irma Boom starts every book with a tiny handmade model to check structure and the spread of text and images. Make a paper dummy before any print file. [Designers & Books](https://www.designersandbooks.com/blog/book-builder-conversation-irma-boom)
+- Jörg Colberg's first rule: "Why does this book have to be made?"
+- Keep faces, hands and key lines out of the gutter. An open-spine or Swiss binding lies flat, which is what lets a drawing cross the spread: this supports the exposed-spine choice.
+- Two scripts in one book, the known ways: facing pages (Koraïchi; Library of Arabic Literature), two front covers meeting in the middle (*Journal Safar*: "neither dominates", [magCulture](https://magculture.com/safar-journal-4/)), separate editions (Kayfa ta), facsimile plus translation apart (El-Salahi). A warning from the literature: Latin usually ends up dominant and Arabic secondary. Book 1 uses facing pages with Arabic larger and in black; keep it that way.
+
+**Ideas to put to Ahmad** *(inference: mine, he has seen none of them)*
+1. A change of paper for the two prose openers, or for the back matter, so the poems and drawings own the main stock.
+2. Small drawn signs lifted from his own drawings at stanza breaks, in place of the typeset separator, after Adnan and Michaux.
+3. Sketchbook drawings reproduced at real size where the page allows, after Bourgeois.
+4. For the limited edition: a folded accordion insert of one long drawing sequence, or the edition housed in a box.
+5. A cheap zine made from one chapter, as the entry price on a fair table (see pricing below).
+
+**Fairs**
+
+PaperBack (Diriyah Biennale Foundation, JAX): billed as for "artists, collectives, independent publishers and booksellers". 2024 had 14 exhibitors (Brownbook, Cairo Art Book Fair, Set Margins, Kaph among them). 2025: "30 publishers selected after extensive research by the Biennale team" (Rawdah Print, Bin Atiah Studio, Misk among them). 2026: 23 organisations from 19 countries (Art Jameel, Khunfus, Manfalah Vintage among them). 2026 venue given as Studio B6, JAX; entry free with booking in 2025. Channels: [biennale.org.sa/ar/fairs/paperback](https://biennale.org.sa/ar/fairs/paperback), Instagram @paperback_sa.
+
+Ways in *(inference)*: write to the Foundation months ahead, presenting Haddad Studio as a publishing studio with several titles rather than one artist with one book; or place the books on a participant's table. Possible hosts: Khunfus (Saudi, founded 2025), The Book Department (bookshop in JAX, opened Nov 2026; reported that under 5% of its stock is Arabic and those titles sold out in two days, [Arab News](https://www.arabnews.pk/saudi-arabia/in-diriyah-a-bookshop-looks-to-fill-a-gap-in-arabic-language-art-publishing-3006454)), Kaph Books (opening in JAX).
+
+Other fairs:
+
+| Fair | When | How to get in |
+|---|---|---|
+| Misk Art Week Art Book Fair, Riyadh | 5–10 Dec 2026 | Open call ran 9 Jul–31 Aug 2026, listed as free, open to zine makers, artists, designers, illustrators. [Misk](https://miskartinstitute.org/en/exhibitions/art-book-fair-2026) |
+| Focal Point, Sharjah Art Foundation | December, yearly | Invitation or open call; the 2026 call was for UAE-based makers. [SAF](https://www.sharjahart.org/en/press/details/focal-point-returns-this-december) |
+| Cairo Art Book Fair | 16–19 Dec 2026 | Applications closed 30 Jul; table about 80 × 150 cm. |
+| Riyadh International Book Fair | 10–19 Dec 2026 (one source) | Has a "Saudi Authors Corner" for self-published books. [Saudi Gazette](https://saudigazette.com.sa/article/664561/saudi-arabia/riyadh-international-book-fair-2026-set-for-december-10-19) |
+| Fall for Print, Beirut Art Center | first edition Sept 2025 | Not checked. |
+
+**Pricing and run sizes**
+- Fair tables elsewhere: zines $1–15, artists' books around $40, photobooks around $70. [Printed Matter table listing](https://www.printedmatter.org/catalog/tables/979)
+- Printed Matter takes books on consignment at 50/50 under $100. [Printed Matter](https://www.printedmatter.org/submit)
+- Runs: a few hundred copies for a first book; offset often starts around 750; a special edition can share the trade interior's print run. [Kickstarter guide](https://updates.kickstarter.com/planning-your-photobook-or-art-book/)
+- Top of the regional market: Dongola's *The Book of Mud*, edition of 65, signed and numbered, $4,200–5,000; their *Cities Under Quarantine*, 750 copies at $95. [Dongola](https://dongola.com/?p=1324)
+- A ladder to propose *(inference)*: zine or chapbook → trade edition of 300–500 → 30–65 signed copies, each with an original ballpoint drawing on the pen page. Numbers are his to set.

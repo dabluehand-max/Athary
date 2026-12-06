@@ -1,0 +1,40 @@
+/* Book 3 on top of the shared sheet: the accent is the burnt vermilion of the pastels */
+:root{ --blue:#c0401a }
+.clipbox{ position:absolute; overflow:hidden } .clipbox img{ position:absolute; display:block; max-width:none }
+.fit{ position:absolute; display:block }
+/* chapter opener: the statement sits under the thread, Arabic on the colour, English on the paper */
+.ch-st{ position:absolute; right:17mm; left:20mm; top:171mm; font:400 12pt/6.5mm 'Amiri'; direction:rtl; text-align:justify }
+.ch-st p{ margin:0 0 1.6mm }
+.ch-st.en{ direction:ltr; text-align:left; left:17mm; right:24mm; top:163mm; font:400 10.4pt/5.5mm 'Crimson Pro'; color:var(--blue) }
+.ch-st.v p{ margin:0; text-align:right } .ch-st.en.v p{ text-align:left }
+.ch-yr.en3{ right:auto; left:17mm; top:51mm; direction:ltr; font:400 7.6pt 'IBM Plex Sans'; color:var(--blue); letter-spacing:.2em; position:absolute }
+/* captions that stand on paper */
+.capb{ position:absolute; bottom:11mm; font:400 6.4pt/3.7mm 'IBM Plex Sans Arabic','IBM Plex Sans'; color:var(--grey); letter-spacing:.03em }
+.capb.r{ right:17mm; text-align:right } .capb.l{ left:17mm } .capb span{ display:block } .capb .a{ direction:rtl }
+/* a sheet of studies */
+.cell{ position:absolute; display:flex; align-items:center; justify-content:center } .cell img{ display:block }
+/* the statement that names the book */
+.st3-ar{ position:absolute; right:22mm; width:126mm; top:26mm; font:400 17pt/10.4mm 'Amiri'; direction:rtl; text-align:right }
+.st3-ar b{ font:700 17pt/10.4mm 'Aref Ruqaa'; color:var(--blue) } .st3-ar p{ margin:0 0 6mm }
+.st3-en{ position:absolute; left:22mm; width:122mm; top:28mm; font:italic 400 13pt/7mm 'Crimson Pro'; color:var(--blue) } .st3-en p{ margin:0 0 5mm }
+.st3-src{ position:absolute; left:22mm; top:17mm; font:400 6.4pt 'IBM Plex Sans'; letter-spacing:.2em; color:var(--grey) }
+.st3-src.ar{ left:auto; right:22mm; font-family:'IBM Plex Sans Arabic'; letter-spacing:.04em; font-size:7pt }
+/* biography */
+.cv{ position:absolute; top:22mm; left:17mm; right:17mm; bottom:18mm; columns:2; column-gap:8mm; font:400 6.9pt/4.1mm 'IBM Plex Sans Arabic','IBM Plex Sans'; column-fill:auto }
+.cv.ar{ direction:rtl; font-size:7.6pt; line-height:4.5mm } .cv h3{ margin:0 0 1.6mm; font:500 7pt 'IBM Plex Sans Arabic','IBM Plex Sans'; letter-spacing:.14em; color:var(--blue); break-after:avoid }
+.cv.ar h3{ letter-spacing:.02em; font-size:8.4pt } .cv section{ margin:0 0 5.2mm; break-inside:avoid }
+.cv div{ display:flex; gap:2.4mm; margin-bottom:.7mm } .cv div b{ flex:none; min-width:15mm; font-weight:500 } .cv.ar div b{ min-width:17mm }
+.cv h2{ margin:0 0 6mm; font:700 20pt/1.3 'Aref Ruqaa'; color:var(--blue); column-span:all } .cv.en h2{ font:italic 400 16pt/1.3 'Crimson Pro' }
+/* installation page */
+.in-ar{ position:absolute; right:17mm; top:150mm; width:136mm; font:700 30pt/1.5 'Aref Ruqaa'; color:var(--blue); direction:rtl; text-align:right }
+.in-tx{ position:absolute; right:17mm; top:176mm; width:136mm; font:400 11.4pt/6.4mm 'Amiri'; direction:rtl; text-align:justify }
+.in-en{ position:absolute; left:17mm; top:152mm; width:136mm; font:italic 400 19pt/1.3 'Crimson Pro'; color:var(--blue) }
+.in-te{ position:absolute; left:17mm; top:176mm; width:132mm; font:400 9.8pt/5.3mm 'Crimson Pro' }
+.ln.para.h .ar{ font-weight:700 } .ln.para.h .en{ font-weight:600 }
+/* cover and statement */
+.cv-ar.c3{ bottom:auto; top:15mm } .cv-en.c3{ bottom:auto; top:38mm } .cv-au.c3{ bottom:auto; right:auto; left:14mm; top:19mm }
+.fade{ -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 17%); mask-image:linear-gradient(to bottom, transparent 0, #000 17%) }
+.rights.r3{ right:20mm } .rights.en{ left:20mm }
+.st3-en{ top:24mm; font-size:12.4pt; line-height:6.6mm } .st3-src{ top:14mm } .st3-ar{ top:22mm }
+/* contents: Arabic rows as tall as the English ones, so the two pages line up and the rights fit below */
+.mp.ar .toc div{ padding:1.4mm 0 } .toc i{ display:inline-block }

@@ -1,5 +1,6 @@
 build/node_modules/
 assets/img/
+assets/journal/
 assets/plates/
 out/
 __pycache__/

@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Book 1, whole layout.  One <section> per opened spread: 340 x 240 mm trim, 3 mm bleed.
+"""The engine of the books, and the whole layout of Book 1.
+One <section> per opened spread: 340 x 240 mm trim, 3 mm bleed.
 The book opens from the right: the right-hand page of a spread is read first and carries
 the even number; Arabic sits on it, English faces it on the left.
 
-  python3 build/build.py            -> out/book1-view.html, out/book1-print.html, out/book1.json
+  python3 build/build.py            -> out/book1-view.html, -print.html, -pages.html, out/book1.json
   node build/render.cjs out/book1-view.html  out/book1-spreads.pdf
-  node build/render.cjs out/book1-print.html out/book1-print-spreads.pdf
-  python3 build/split_pages.py      -> single pages with bleed for the printer
+  node build/render.cjs out/book1-pages.html out/book1-pages-raw.pdf
+  python3 build/finish_pdf.py out/book1-pages-raw.pdf out/book1-pages.pdf
+Books 2 and 3 (book2.py, book3.py) import this module for its builders and its writer.
 """
 import json, html, pathlib, re, subprocess, sys
 import numpy as np
@@ -222,7 +224,7 @@ def unit(key, title_ar, title_en, date, rows, cfg):
     else:
         if mode == 'T':
             side = cfg.get('side', 'r'); other = 'l' if side == 'r' else 'r'
-            add(f'<div class="pg {side}">{place(w)}</div>{title_block(title_ar, title_en, date, other, cfg.get("blue", False))}{capt(w, side)}', [(w, side)], a)
+            add(f'<div class="pg {side}">{place(w)}</div>{title_block(title_ar, title_en, date, other, cfg.get("blue", False))}{"" if cfg.get("nocap") else capt(w, side)}', [(w, side)], a)
         elif mode == 'TS':
             sz = tsize(title_ar, (84, 70, 58, 46, 38))
             add(f'{place(w, (0, 52, 340, 188), ay=1)}<div class="ts-ar" style="font-size:{sz}pt">{esc(title_ar)}</div>'
@@ -263,6 +265,7 @@ def chapter(no, c):
         [(c['w'], 'l')], f'ch:{no}')
 
 # ---------------------------------------------------------------- document
+EXTRA_CSS = ''   # a later book adds its own rules on top of the shared sheet
 def css_links(*names): return '\n'.join(f'<link rel="stylesheet" href="{(NM/n).as_uri()}">' for n in names)
 def head(title, mode):
     b = '0mm' if mode == 'view' else '3mm'
@@ -272,7 +275,7 @@ def head(title, mode):
             + css_links('amiri/400.css', 'amiri/700.css', 'amiri/400-italic.css', 'crimson-pro/400.css', 'crimson-pro/400-italic.css', 'crimson-pro/600.css',
                         'ibm-plex-sans/400.css', 'ibm-plex-sans/500.css', 'ibm-plex-sans-arabic/400.css', 'ibm-plex-sans-arabic/500.css',
                         'aref-ruqaa/400.css', 'aref-ruqaa/700.css')
-            + f'<style>@page{{size:{size};margin:0}}\n:root{{--b:{b}}}\n{(ROOT/"build/book1.css").read_text()}\n{gut}</style></head><body class="{mode}">')
+            + f'<style>@page{{size:{size};margin:0}}\n:root{{--b:{b}}}\n{(ROOT/"build/book1.css").read_text()}\n{EXTRA_CSS}\n{gut}</style></head><body class="{mode}">')
 
 def build():
     # rows for every text, measured once in the browser
@@ -296,8 +299,6 @@ def build():
     n_body = len(S)
     M.back(add, place, im, stitch, capt, POEMS, WORKS, META, GAL, ard, esc, datestr)
 
-    # page numbers: spread i carries pages 2i (right) and 2i+1 (left); the first right page is the inside cover
-    ctx = {'anchor': {}, 'work': {}, 'S': S, 'ard': ard}
     order = ['1175', 'pen'] + [p for c in M.CHAPTERS for p in c['poems']]
     def find(rx):
         rx = re.compile(rx)
@@ -306,7 +307,18 @@ def build():
                 if 'en' in r and rx.search(re.sub(r'<[^>]+>', '', html.unescape(r['en']))) and r['k'] in ROWSPREAD:
                     i, side = ROWSPREAD[r['k']]; return 2*i + (1 if side == 'l' else 0)
         return None
-    ctx['find'] = find
+    ctx = write('book1', 'أخيط الحياة بالرسم والشعر', M.cover(im), {'find': find})
+    if ctx:
+        info = json.load(open(OUT/'book1.json'))
+        info['text_spreads'] = {pid: sum(1 for s in S if s['fo'] and s['fo'][0] == esc(POEMS[pid]['title_ar'])) for pid in POEMS}
+        json.dump(info, open(OUT/'book1.json', 'w'), ensure_ascii=False, indent=1)
+        print('pen drawings not placed:', ' '.join(sorted(k for k in META if k.startswith('pens-') and k not in ctx['work'])))
+
+def write(name, title, cover_html, extra=None):
+    """number the pages, resolve the spreads that need page numbers, and write the reading copy,
+    the printer's spreads and the printer's single pages.
+    Spread i carries pages 2i (right) and 2i+1 (left); the first right page is the inside cover."""
+    ctx = {'anchor': {}, 'work': {}, 'S': S, 'ard': ard, **(extra or {})}
     for i, s in enumerate(S):
         if s['a']: ctx['anchor'][s['a']] = 2*i
         for wid, side in s['works']:
@@ -317,28 +329,25 @@ def build():
         if s['fo']:
             h += (f'<div class="fo r"><b>{ard(2*i)}</b> {s["fo"][0]}</div><div class="fo l"><b>{2*i+1}</b> {s["fo"][1]}</div>')
         body.append(f'<section class="sheet" data-i="{i}"><div class="sp">{h}</div></section>')
-    cover = f'<section class="sheet cover"><div class="sp">{M.cover(im)}</div></section>'
+    cover = f'<section class="sheet cover"><div class="sp">{cover_html}</div></section>'
     if SCREEN:
-        (OUT/'book1-screen.html').write_text(head('أخيط الحياة بالرسم والشعر', 'view') + cover + ''.join(body) + '</body></html>')
-        print('screen copy written'); return
+        (OUT/f'{name}-screen.html').write_text(head(title, 'view') + cover + ''.join(body) + '</body></html>')
+        print('screen copy written'); return None
     for mode in ('view', 'print'):
-        doc = head('أخيط الحياة بالرسم والشعر', mode) + (cover if mode == 'view' else '') + ''.join(body) + '</body></html>'
-        (OUT/f'book1-{mode}.html').write_text(doc)
+        doc = head(title, mode) + (cover if mode == 'view' else '') + ''.join(body) + '</body></html>'
+        (OUT/f'{name}-{mode}.html').write_text(doc)
     # single pages for the printer, in reading order: right page of each spread, then left; inside covers left out
     singles = []
     for i, b in enumerate(body):
         for side in ('r', 'l'):
             if (i == 0 and side == 'r') or (i == len(body)-1 and side == 'l'): continue
             singles.append(b.replace('class="sheet"', f'class="sheet half {side}"', 1))
-    (OUT/'book1-pages.html').write_text(head('أخيط الحياة بالرسم والشعر', 'pages') + ''.join(singles) + '</body></html>')
+    (OUT/f'{name}-pages.html').write_text(head(title, 'pages') + ''.join(singles) + '</body></html>')
     pages = 2*(len(S)-1)
-    info = {'spreads': len(S), 'pages': pages, 'signatures_of_16': pages/16,
-            'anchors': ctx['anchor'], 'works': ctx['work'],
-            'text_spreads': {k: sum(1 for s in S if s['fo'] and s['fo'][0] == esc(t)) for k, t in [(pid, POEMS[pid]['title_ar']) for pid in POEMS]}}
-    json.dump(info, open(OUT/'book1.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump({'spreads': len(S), 'pages': pages, 'signatures_of_16': pages/16, 'anchors': ctx['anchor'], 'works': ctx['work']},
+              open(OUT/f'{name}.json', 'w'), ensure_ascii=False, indent=1)
     print(f'spreads {len(S)}  pages {pages}  ({pages/16:.2f} signatures of 16)')
-    unused = sorted(k for k in META if k.startswith('pens-') and k not in ctx['work'])
-    print('pen drawings not placed:', ' '.join(unused))
+    return ctx
 
 if __name__ == '__main__':
     build()

@@ -9,10 +9,15 @@ DST.mkdir(exist_ok=True)
 # white point per work (fraction of paper brightness that becomes pure white)
 WP = {'default':0.93, **{f'pens-{n:03d}':0.87 for n in (8,9,49,50,52,53,54,55,56)}, 'pens-042':0.86,'pens-047':0.84,'pens-043':0.86,'pens-051':0.76,'pens-007':0.95}
 WP.update({'pens-047':0.90,'kinda-self-portraits-008':0.88,'kinda-self-portraits-007':0.90,'kinda-self-portraits-006':0.92,
-           'identity-011':0.86,'identity-012':0.88,'communication-003':0.94,'the-feminine-005':0.90})
+           'identity-011':0.86,'identity-012':0.88,'communication-003':0.94,'the-feminine-005':0.90,
+           'baseera-001':0.93,'baseera-002':0.93,'baseera-004':0.93})
 RAW = {'baseera-003'}   # ids kept as photographed (no paper removal)
+def is_line_work(wid):
+    """paper removal is for pen drawings and the few sketchbook pages listed in WP; paintings and collages stay as shot"""
+    return wid not in RAW and (wid.startswith('pens-') or wid in WP)
 # crops for sketchbook photographs: fractions (left, top, right, bottom)
-CROP = {'identity-011':(0.03,0.03,0.90,0.93), 'identity-012':(0.13,0.03,0.86,0.97)}
+CROP = {'identity-011':(0.03,0.03,0.90,0.93), 'identity-012':(0.13,0.03,0.86,0.97),
+        'kinda-self-portraits-008':(0.05,0.02,0.97,0.86), 'communication-003':(0.03,0.02,0.98,0.95)}
 
 def paper_white(im, wp):
     a = np.asarray(im.convert('RGB')).astype(np.float32)
@@ -36,16 +41,16 @@ def paper_white(im, wp):
     out = np.where(m > 0.90, 1 - (1-out) * np.clip((0.985 - m) / 0.085, 0, 1), out)
     return Image.fromarray((out*255+0.5).astype(np.uint8))
 
-def run(ids=None):
+def run(ids=None, dst=DST):
     for f in sorted(SRC.glob('*.webp')):
         wid = f.stem
         if ids and wid not in ids: continue
         im = Image.open(f).convert('RGB')
         if wid in CROP:
             l,t,r,b = CROP[wid]; im = im.crop((int(l*im.width),int(t*im.height),int(r*im.width),int(b*im.height)))
-        if wid not in RAW:
+        if is_line_work(wid):
             im = paper_white(im, WP.get(wid, WP['default']))
-        im.save(DST/f'{wid}.jpg', quality=92, subsampling=0, optimize=True)
+        im.save(dst/f'{wid}.jpg', quality=92, subsampling=0, optimize=True)
 if __name__=='__main__':
     run(set(sys.argv[1:]) or None)
     print('ok', len(list(DST.glob('*.jpg'))))

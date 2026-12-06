@@ -86,11 +86,13 @@ def structure(pid, body):
     flush()
     return stanzas, airy
 
+# print spelling of transliterations: long vowels keep their macron, dotted letters lose the dot
+PLAIN = str.maketrans({'ḥ':'h','ṣ':'s','ṭ':'t','ḍ':'d','ẓ':'z','Ḥ':'H','Ṣ':'S','Ṭ':'T','Ḍ':'D','Ẓ':'Z','ʿ':'‘','ʾ':'’'})
 def en_blocks():
     d={}
     for f in sorted((ROOT/'data').glob('poems_en_*.txt')):
         cur=None
-        for line in f.read_text().split('\n'):
+        for line in f.read_text().translate(PLAIN).split('\n'):
             if line.startswith('### '):
                 parts=[x.strip() for x in line[4:].split('|')]
                 cur=parts[0]; d[cur]={'title':parts[1],'lines':[], 'paras':[[]]}

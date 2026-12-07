@@ -147,6 +147,7 @@ def work_cap(wid):
             ', '.join(x for x in [t.get('en', ''), str(y) if y else '', m.get('en', ''), sz or ''] if x))
 
 # ---------------------------------------------------------------- the parts
+COVER = ('b2-cover', 'identity-010', (.20, .045, .855, .99), .84)
 ORD_EN = ['One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen']
 ART = {1: 'identity-001', 2: 'identity-012', 3: 'identity-006', 4: 'identity-010', 5: 'identity-002', 6: 'identity-011', 7: 'identity-003',
        8: 'identity-004', 9: 'identity-009', 10: 'identity-007', 11: 'identity-005', 12: 'J:detail', 13: 'identity-008'}
@@ -162,6 +163,7 @@ PQ = {1: ('q0026', 'تعلمنا مبكرًا أن غطاء الرأس مقيا�
       9: ('q0306', 'العقال في الشعر فعلٌ أخلاقي لا شيءٌ جمالي.', 'The agal in poetry is a moral act, not an aesthetic thing.'),
       10: ('q0327', 'السيخي ينسى عمامته، والسعودي لا ينسى عقاله.', 'The Sikh forgets his turban, and the Saudi does not forget his agal.'),
       11: ('q0360', 'الزي الموحد المستمر يصنع جسدًا موحدًا مستمرًا، والجسد يصنع الفكر.', 'Continuous uniform dress makes a continuous uniform body, and the body makes thought.'),
+      12: ('q0378', 'الرؤوس في العمل تُقرأ من بعيد كخط واحد، والأقدام تُقرأ من قريب كبصمات مختلفة.', 'The heads in the work read from a distance as a single line, and the feet read from close up as different prints.'),
       13: ('q0437', 'ولهذا لا نتكلم عنه: ما يضبطنا لا نراه.', 'This is why we do not talk about it: what regulates us, we do not see.')}
 for p, (i, a, e) in PQ.items(): assert a in strip(nomark(QD[i]['ar'])) and e in strip(nomark(E[i])), (p, i)
 
@@ -178,6 +180,7 @@ def opener(p):
         if art.startswith('J:'): wid = J(art[2:]); ca, ce = FIGCAP[art[2:]]
         else: wid = art; ca, ce = work_cap(wid)
         left = page(wid, 'l'); works = [(wid, 'l')]
+        if art == COVER[1]: left = crop(derived(*COVER), (0, 0, 170, 240), ay=.1, bleed=(3, 3, 0, 3))
         cap = f'<div class="p-cap"><span dir="rtl" style="text-align:left">{esc(ca)}</span><span>{esc(ce)}</span></div>'
         en = f'<div class="p-e"><div class="a">{esc(te)}</div>{f"<div class=s>{esc(se)}</div>" if se else ""}</div>'
     else:
@@ -250,7 +253,7 @@ def photographs():
     """the installation, as the artist photographed it"""
     a, sf, h, g = J('ahmad'), J('small-figures'), J('heads'), J('studio-grid')
     cp = lambda n: FIGCAP[n]
-    add(crop(a, (170, 0, 170, 240), bleed=(0, 3, 3, 3)) + crop(sf, (0, 0, 170, 240), bleed=(3, 3, 0, 3)), [(a, 'r'), (sf, 'l')])
+    add(crop(a, (170, 0, 170, 240), bleed=(0, 3, 3, 3)) + crop(sf, (0, 0, 170, 240), bleed=(3, 3, 0, 3)), [(a, 'r'), (sf, 'l')], a='photos')
     caps_ar = [('الصفحة السابقة، يمينًا', cp('ahmad')[0]), ('الصفحة السابقة، يسارًا', cp('small-figures')[0]), ('أعلى', cp('heads')[0]), ('يسارًا', cp('studio-grid')[0])]
     caps_en = [('Previous spread, right', cp('ahmad')[1]), ('Previous spread, left', cp('small-figures')[1]), ('Above', cp('heads')[1]), ('This page', cp('studio-grid')[1])]
     add(crop(h, (0, 20, 340, 72), bleed=(3, 0, 3, 0)) + crop(g, (0, 104, 100, 136), bleed=(3, 0, 0, 3))
@@ -336,12 +339,16 @@ for V, src in ((V1, 'ja0073'), (V2, 'ja0075')):
     for _, v in V: assert v in JAD[src]['ar'], v
 V1_EN = [strip(JED[f'je{n:04d}']['ar']).strip('“”"').replace(' 😎🔥', '') for n in range(32, 48)]
 V2_EN = [x.strip() for x in re.findall(r'“([^”]+)”', JED['je0048']['ar'].split('</b>')[1].replace('The compliments were often about my style; no one has ever commented on my physical handsomeness.', '“The compliments were often about my style; no one has ever commented on my physical handsomeness.”'))]
+def lat2(t):
+    """Latin inside an Arabic answer: a word stays in the line, a whole sentence takes a line of its own"""
+    f = lambda m: f'<bdi dir="ltr"{" class=own" if len(m.group(0)) > 30 else ""}>{m.group(0)}</bdi>'
+    return re.sub(r"\(?[A-Za-z][A-Za-z0-9 ,.'’&:;!?-]*[A-Za-z0-9]\)?", f, t)
 def vsize(v): n = len(v); return 22 if n <= 22 else 17 if n <= 48 else 13 if n <= 95 else 10.5 if n <= 170 else 8.4
 def voices(V, VEN, q_ar, q_en):
     def one(k, v):
         if k == 'e': return f'<div class="v e" style="font-size:{vsize(v)*.86:.1f}pt;line-height:1.5">{esc(v)}</div>'
-        if len(v) <= 60: return f'<div class="v a" style="font-size:{vsize(v):.1f}pt;line-height:1.5">{lat(esc(v))}</div>'
-        return f'<div class="v a long" style="font-size:{13 if len(v) <= 110 else 11.4 if len(v) <= 200 else 9.8}pt">{lat(esc(v))}</div>'
+        if len(v) <= 60: return f'<div class="v a" style="font-size:{vsize(v):.1f}pt;line-height:1.5">{lat2(esc(v))}</div>'
+        return f'<div class="v a long" style="font-size:{13 if len(v) <= 110 else 11.4 if len(v) <= 200 else 9.8}pt">{lat2(esc(v))}</div>'
     orig = ''.join(one(k, v) for k, v in V)
     en = ''.join(f'<div class="v e" style="font-size:{vsize(v)*.86:.1f}pt;line-height:1.5">{esc(v)}</div>' for v in VEN)
     add(f'<div class="pg r blue"></div><div class="pg l blue"></div><div class="vx ar"><div class="q">{esc(q_ar)}</div>{orig}</div><div class="vx en"><div class="q">{esc(q_en)}</div>{en}</div>')
@@ -374,20 +381,26 @@ def second_study():
             voices(V1, V1_EN, q, strip(JED['je0030']['ar']) + ' ' + strip(JED['je0031']['ar']))
             q = JAD['ja0075']['ar']; q = q[:q.index('“Confident')]
             voices(V2, V2_EN, q, strip(JED['je0048']['ar'].split('</b>')[0]))
-    # the statement of the work that came out of it, and the thanks that close the study
+    # the work that came out of it: its name and the two sentences it starts from, then its statement and the thanks that close the study
+    said = ['كل فلفل عشان تصير رجال', 'هذه الألوان مايلبسها الرجال']; said_en = ['Eat the chilli so you’ll be a man.', 'Men don’t wear colours like these.']
+    k6 = next(x[2] for x in KB if x[0] == 'k0006'); assert all(x in k6 for x in said) and all(x.replace('’', "'") in KBE['k0006'] for x in said_en)
+    add('<div class="pg r blue"></div><div class="pg l blue"></div><div class="mq-l ar">البيان الفني</div><div class="mq-l en">THE WORK</div>'
+        + ''.join(f'<div class="kf-s ar" style="top:{44+n*22}mm"><i>«</i>{x}<i>»</i></div>' for n, x in enumerate(said))
+        + ''.join(f'<div class="kf-s en" style="top:{46+n*13}mm">“{x}”</div>' for n, x in enumerate(said_en))
+        + '<div class="kf-t ar">كبرت</div><div class="kf-t en">I Grew Up</div>', a='kabirt')
     body = [x for x in KB if int(x[0][1:]) >= 6 and int(x[0][1:]) <= 15]
     add('<div class="pg r blue"><div class="kb-t">كبرت</div><div class="kb-m">٢٠٢٤ · أقمشة، ألوان أكريلك، عرض أدائي، تركيب · ٢٫٣٠ × ٣ × ٢ م</div>'
         '<div class="kb-x">' + ''.join(f'<p>{esc(x[2])}</p>' for x in body) + '</div>'
         '<div class="kb-th">' + ' '.join(esc(strip(JAD[f"ja{n:04d}"]["ar"])) for n in (159, 160, 161)) + '</div></div>'
         '<div class="pg l"><div class="kb-te">I Grew Up</div><div class="kb-me">2024 · FABRICS, ACRYLIC PAINT, PERFORMANCE, INSTALLATION · 2.30 × 3 × 2 M</div>'
         '<div class="kb-xe">' + ''.join(f'<p>{esc(KBE[x[0]])}</p>' for x in body) + '</div>'
-        '<div class="kb-th en">' + ' '.join(THANKS_EN) + '</div></div>', a='kabirt')
+        '<div class="kb-th en">' + ' '.join(THANKS_EN) + '</div></div>')
 
 # ---------------------------------------------------------------- front and back
 RIGHTS_AR = '© أحمد حداد. جميع الحقوق محفوظة.<br>النصوص والأعمال للفنان.<br>الترجمة الإنجليزية مسودة أولى بانتظار مراجعته.<br>حداد استديو، حي جاكس، الرياض.<br>نسخة مراجعة.'
 RIGHTS_EN = '© Ahmad Haddad. All rights reserved.<br>Texts and works by the artist.<br>The English translation is a first draft awaiting his review.<br>Haddad Studio, JAX District, Riyadh.<br>Review copy.'
 def cover():
-    c = derived('b2-cover', 'identity-010', (.20, .045, .855, .99), .84)
+    c = derived(*COVER)
     return ('<div class="pg r blue"><div class="bk-ar">العقال لا يُغطي ولا يُدفئ ولا يُزيّن؛<br>يُثبّت.</div><div class="bk-en">The agal does not cover, does not warm<br>and does not adorn; it holds in place.</div>'
             '<div class="bk-pub">حداد استديو · HADDAD STUDIO</div></div>'
             f'<div class="pg l"><img class="abs fade" style="width:150mm;left:10mm;top:50mm" src="{im(c)}"><div class="cv-ar c2">{TITLE_AR}</div><div class="cv-en c2">{TITLE_EN}</div>'
@@ -405,8 +418,8 @@ def front():
         for p in range(1, 15):
             ta, sa, te, se = titles(p)
             ar.append((f'<b>{ard(p)}</b>{esc(ta)}', A[f'part:{p}'])); en.append((f'<b>{p}</b>{esc(te)}', A[f'part:{p}']))
-        ar += [('حدود جمال الرجل السعودي<i>٢٠٢٤</i>', A['jamal']), ('كبرت: بيان العمل<i>٢٠٢٤</i>', A['kabirt']), ('عن الفنان', A['about']), ('عن هذه النسخة', A['note'])]
-        en += [('The Boundaries of Beauty for the Saudi Man<i>2024</i>', A['jamal']), ('I Grew Up: statement of the work<i>2024</i>', A['kabirt']), ('About the Artist', A['about']), ('A Note on This Copy', A['note'])]
+        ar += [('حدود جمال الرجل السعودي<i>٢٠٢٤</i>', A['jamal']), ('كبرت: بيان العمل<i>٢٠٢٤</i>', A['kabirt']), ('الأعمال في هذا الكتاب', A['works']), ('عن الفنان', A['about']), ('عن هذه النسخة', A['note'])]
+        en += [('The Boundaries of Beauty for the Saudi Man<i>2024</i>', A['jamal']), ('I Grew Up: statement of the work<i>2024</i>', A['kabirt']), ('Works in This Book', A['works']), ('About the Artist', A['about']), ('A Note on This Copy', A['note'])]
         return ('<div class="pg r"><div class="mp ar"><h2>المحتويات</h2><div class="toc t2">' + ''.join(f'<div><span>{t}</span><u>{ard(p)}</u></div>' for t, p in ar) + '</div></div></div>'
                 '<div class="pg l"><div class="mp en"><h2>Contents</h2><div class="toc t2">' + ''.join(f'<div><span>{t}</span><u>{p}</u></div>' for t, p in en) + '</div></div></div>'
                 f'<div class="rights ar r3">{RIGHTS_AR}</div><div class="rights en">{RIGHTS_EN}</div>')
@@ -415,14 +428,32 @@ def front():
 NOTE_AR = ['كُتب بحث العقال بالعربية، وترجمته الإنجليزية هنا مسودة أولى بانتظار مراجعة الفنان. دراسة «حدود جمال الرجل السعودي» كتبها بالعربية المحكية وله ترجمتها الإنجليزية المنشورة، وهي هنا كما نشرها، عدا بيان «كبرت» فترجمته الإنجليزية مسودة جديدة.',
            'يُطبع البحث كاملًا. تُركت خارج الكتاب الصور المنقولة عن مصادر أخرى في النسخة المنشورة على موقع حداد استديو، وبقيت صور الفنان ورسومه. الرسوم التوضيحية الثلاثة أُعيد رسمها بألوان الكتاب، وتسمياتها الإنجليزية مسودة.',
            'المراجع كما وردت في البحث وبلغاتها. أرقام الجدول الأول في الجزء الثالث كانت تحيل في الأصل إلى مراجع غير مدرجة في القائمة، فحُذفت الأرقام من الجدول وبقي نصه.',
-           'إجابات المشاركين في الاستبيان منشورة بلغتها وبإملائها كما كُتبت، ونتائج الاستبيان صور من النموذج الأصلي. لوحات مجموعة «الهوية» التي تفتتح الأجزاء موزعة على الأجزاء باجتهاد من المصمم.',
+           'إجابات المشاركين في الاستبيان منشورة بلغتها وبإملائها كما كُتبت، ونتائج الاستبيان صور من النموذج الأصلي. إجابات سؤال «ممكن تذكره؟» وصلت في المصدر ملتصقة بلا فواصل، فتُركت خارج هذه النسخة إلى أن تُفصل.',
+           'أعمال مجموعة «الهوية» التي تفتتح الأجزاء وُزّعت عليها باجتهاد من المصمم، والجملة المفردة على الصفحة السوداء في كل جزء منقولة من نصه بحروفها.',
            'صور الأعمال في هذه النسخة بدقة الموقع، وتُستبدل بها الأصول عالية الدقة قبل الطباعة.']
 NOTE_EN = ['The agal study was written in Arabic; its English version here is a first draft awaiting the artist’s review. He wrote “The Boundaries of Beauty for the Saudi Man” in spoken Arabic and published his own English version, which stands here as he published it, except for the statement of “I Grew Up”, whose English is a new draft.',
            'The study is printed in full. The pictures taken from other sources in the version published on the Haddad Studio website are left out; the artist’s own photographs and drawings stay. The three diagrams are redrawn in the colours of the book, and their English labels are drafts.',
            'The references stand as they are in the study, in their own languages. The numbers in the first table of Part Three pointed to references that are not in the list, so the numbers were taken out of the table and its text stays.',
-           'The answers of the survey’s participants are printed in the language and spelling in which they were written, and the survey results are pictures of the original form. The works from the “Identity” collection that open the parts were placed there by the designer.',
+           'The answers of the survey’s participants are printed in the language and spelling in which they were written, and the survey results are pictures of the original form. The answers to the question “Can you name it?” reached the source run together without breaks; they are left out of this copy until they are separated.',
+           'The works from the “Identity” collection that open the parts were placed there by the designer, and the single sentence on the black page in each part is taken word for word from its text.',
            'The images in this copy are at website resolution and will be replaced by the high-resolution originals before printing.']
+def works_list():
+    def fn(ctx):
+        A = ctx['anchor']; ph = A['photos']
+        ia, ie = FIGCAP['installation']
+        items = [(J('installation'), ia, ie, [2, A['part:12']+1, ph, ph+1, ph+2, ph+3])]
+        for p, art in ART.items():
+            if not art.startswith('J:'): items.append((art, *work_cap(art), [A[f'part:{p}']+1]))
+        items.sort(key=lambda x: x[3][0])
+        def cell(wid, ca, ce, pp):
+            m = META[wid]; r = m['w']/m['h']; w = min(30, 38*r); return (f'<div><span class="th"><img style="width:{w:.1f}mm" src="{im(wid)}"></span>'
+                    f'<u>{"، ".join(ard(x) for x in pp)}</u><span class="a">{lat(esc(ca))}</span><span class="e">{esc(ce)}</span></div>')
+        g = lambda L: '<div class="wl">' + ''.join(cell(*x) for x in L) + '</div>'
+        return (f'<div class="pg r"><div class="mp ar"><h2>الأعمال في هذا الكتاب</h2></div>{g(items[:8])}</div>'
+                f'<div class="pg l"><div class="mp en"><h2>Works in This Book</h2></div>{g(items[8:])}</div>')
+    add(fn, a='works')
 def back():
+    works_list()
     about = GAL['texts']['about']; paras = lambda s: [x.replace('\n', ' ').strip() for x in s.split('\n\n') if x.strip()]
     add('<div class="pg r"><div class="mp ar"><h2>عن الفنان</h2>' + ''.join(f'<p>{lat(esc(t))}</p>' for t in B3.BIO_AR) + '</div></div>'
         '<div class="pg l"><div class="mp en"><h2>About the Artist</h2>' + ''.join(f'<p>{esc(t)}</p>' for t in paras(about['bio_en'][0])) + '</div></div>', a='about')

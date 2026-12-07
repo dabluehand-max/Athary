@@ -79,8 +79,17 @@
 .mq-l{ position:absolute; top:22mm; font:500 7pt 'IBM Plex Sans Arabic','IBM Plex Sans'; letter-spacing:.2em; color:#fff; opacity:.7 } .mq-l.ar{ right:17mm; letter-spacing:.04em; font-size:8.4pt } .mq-l.en{ left:17mm }
 /* fixes after the first proof */
 .p-e.ar{ left:22mm; right:17mm } .p-e.ar .a{ font:700 22pt/1.5 'Aref Ruqaa'; direction:rtl; text-align:right }
-.mp .toc.t2 div{ padding:.95mm 0 }
+.mp .toc.t2 div{ padding:0; line-height:7mm }
 .kb-t{ top:13mm; font-size:62pt } .kb-m{ top:47mm } .kb-x{ top:58mm; font-size:11.2pt; line-height:6.1mm } .kb-x p{ margin:0 0 1.5mm }
 .kb-te{ top:20mm; font-size:26pt } .kb-me{ top:36mm } .kb-xe{ top:50mm; font-size:9.7pt; line-height:5.05mm } .kb-xe p{ margin:0 0 1.5mm }
 .kb-th{ position:absolute; right:17mm; left:20mm; bottom:13mm; padding-top:2.2mm; border-top:.15mm solid rgba(255,255,255,.4); font:400 7pt/4.2mm 'IBM Plex Sans Arabic'; direction:rtl; text-align:right; opacity:.85 }
 .kb-th.en{ left:17mm; right:22mm; direction:ltr; text-align:left; border-top-color:#c9c9cd; font:400 6.5pt/3.8mm 'IBM Plex Sans'; color:var(--grey); opacity:1 }
+/* «كبرت», named on the black */
+.kf-s{ position:absolute; color:#fff } .kf-s.ar{ right:17mm; width:140mm; font:700 30pt/1.5 'Aref Ruqaa'; direction:rtl; text-align:right } .kf-s.en{ left:17mm; width:136mm; font:italic 400 19pt/1.35 'Crimson Pro' }
+.kf-t{ position:absolute; color:var(--red) } .kf-t.ar{ right:15mm; bottom:14mm; font:700 150pt/1 'Aref Ruqaa'; direction:rtl } .kf-t.en{ left:17mm; bottom:24mm; font:italic 400 54pt/1 'Crimson Pro' }
+/* the works, listed with their pages */
+.wl{ position:absolute; top:50mm; left:17mm; right:17mm; display:grid; grid-template-columns:repeat(4, 1fr); gap:9mm 5.3mm; direction:rtl }
+.wl div{ font:400 5.9pt/3.3mm 'IBM Plex Sans Arabic','IBM Plex Sans'; color:#555 } .wl .th{ display:flex; height:38mm; align-items:flex-end; margin-bottom:2.2mm } .wl img{ display:block }
+.wl u{ display:block; text-decoration:none; font-weight:500; color:var(--red); margin-bottom:.6mm } .wl span.a{ display:block; direction:rtl; text-align:right; color:var(--ink) } .wl span.e{ display:block; direction:ltr; text-align:left; margin-top:.8mm }
+.kf-s.ar i{ font:400 26pt/1 'Amiri'; opacity:.7; margin:0 1.2mm }
+.vx .v.a bdi.own{ display:block; text-align:right }

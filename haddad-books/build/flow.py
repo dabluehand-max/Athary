@@ -8,6 +8,8 @@ from collections import defaultdict
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT/'out'
 GAP = 30  # mm between measuring columns
+WORD = lambda e: e   # hook: what a book does to one escaped word (reference marks, for instance)
+FILL = {}             # (name, lang, section) -> height in mm of every page, from the last run
 
 def toks(h):
     """inline html with <b>/<i> -> [(word, bold, italic, glued to the word before)]"""
@@ -34,7 +36,7 @@ def render(T, spans=False):
         sp = '' if (glue or k == 0) else ' '
         if (b, i) != cur: out.append(tags(cur, True) + sp + tags((b, i), False)); cur = (b, i)
         else: out.append(sp)
-        e = html.escape(w, quote=False)
+        e = WORD(html.escape(w, quote=False))
         out.append(f'<span class="w">{e}</span>' if spans else e)
     out.append(tags(cur, True))
     return ''.join(out)
@@ -45,7 +47,7 @@ def block_html(b, spans=False, part=None, cont=False, split=False):
     T = b['T'] if part is None else b['T'][part[0]:part[1]]
     cls = f'b {b["t"]} {b.get("cls", "")}' + (' cont' if cont else '') + (' split' if split else '')
     mk = f'<span class="mk">{b["mk"]}</span>' if b.get('mk') and not cont else ''
-    return f'<div class="{cls}">{mk}{render(T, spans)}</div>'
+    return f'<div class="{cls}"{b.get("attr", "")}>{mk}{render(T, spans)}</div>'
 
 def _run(doc_path, js):
     code = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();"
@@ -55,15 +57,17 @@ def _run(doc_path, js):
     if res.returncode: raise SystemExit(res.stderr)
     return json.loads(res.stdout)
 
-def flow(sections, lang, head, W, H, name='flow'):
+def flow(sections, lang, head, W, H, name='flow', styles=None):
     """sections: {key: [block]} with block = {'t': 'p'|'h3'|'li'|'bq'|'raw', 'html': ..., 'mk': marker, 'cls': ...}
-    -> {key: [page html]}; every block gets b['page'] = index of the page it starts on (within its section)"""
+    -> {key: [page html]}; every block gets b['page'] = index of the page it starts on (within its section).
+    styles: {key: css} set on that section alone (a type size, for copyfitting)"""
+    styles = styles or {}
     for blocks in sections.values():
         for b in blocks:
             if b['t'] != 'raw': b['T'] = toks(b['html'])
     for key in sections: sections[key] = [b for b in sections[key] if b['t'] == 'raw' or b['T']]
     doc = head + ''.join(
-        f'<div class="flow {lang}" data-s="{html.escape(str(key))}" style="width:{W}mm;height:{H}mm;column-width:{W}mm;column-gap:{GAP}mm;column-fill:auto;margin-bottom:12mm">'
+        f'<div class="flow {lang}" data-s="{html.escape(str(key))}" style="width:{W}mm;height:{H}mm;column-width:{W}mm;column-gap:{GAP}mm;column-fill:auto;margin-bottom:12mm;{styles.get(key, "")}">'
         + ''.join(block_html(b, spans=True) for b in blocks) + '</div>' for key, blocks in sections.items()) + '</body></html>'
     f = OUT/f'{name}-{lang}-measure.html'; f.write_text(doc)
     js = ("()=>[...document.querySelectorAll('.flow')].map(f=>{const R=f.getBoundingClientRect();const rtl=getComputedStyle(f).direction==='rtl';"
@@ -86,10 +90,12 @@ def flow(sections, lang, head, W, H, name='flow'):
         n = max(pages)+1 if pages else 0
         res[key] = [''.join(pages.get(i, [])) for i in range(n)]
     # check: no rebuilt page may be taller than the text block
-    doc = head + ''.join(f'<div class="pgflow {lang}" data-s="{html.escape(str(key))}:{i}" style="width:{W}mm;margin-bottom:8mm">{p}</div>'
+    doc = head + ''.join(f'<div class="pgflow {lang}" data-s="{html.escape(str(key))}:{i}" style="width:{W}mm;margin-bottom:8mm;{styles.get(key, "")}">{p}</div>'
                          for key, pp in res.items() for i, p in enumerate(pp)) + '</body></html>'
     f = OUT/f'{name}-{lang}-check.html'; f.write_text(doc)
     hs = _run(f, "()=>[...document.querySelectorAll('.pgflow')].map(e=>[e.dataset.s,e.getBoundingClientRect().height*25.4/96])")
+    for key in res: FILL[name, lang.split()[0], str(key)] = []
+    for k, h in hs: FILL[name, lang.split()[0], k.rsplit(':', 1)[0]].append(round(h, 1))
     over = [(k, round(h, 1)) for k, h in hs if h > H + .8]
     if over: print(f'  {lang}: pages taller than {H} mm:', over)
     return res

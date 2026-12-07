@@ -29,6 +29,7 @@ def blocks(html, prefix):
     body = BeautifulSoup(html, 'lxml').body
     B, part, skipped, n = [], -1, 0, [0]
     def add(t, ar, **kw):
+        if t == 'table': B.append({'id': kw['tid'], 'part': part, 't': t, 'ar': '', **kw}); return   # no running number: ids of the text stay as they were
         if t != 'fig' and t != 'diagram' and not ar: return
         n[0] += 1; B.append({'id': f'{prefix}{n[0]:04d}', 'part': part, 't': t, 'ar': ar, **kw})
     def figure(f):
@@ -61,15 +62,16 @@ def blocks(html, prefix):
     walk(body)
     return B, skipped
 
-def units(B):
-    """translation units: (id, type, arabic)"""
+def units(B, tables=False):
+    """translation units: (id, type, arabic); the cells of the tables go to a file of their own"""
     U = []
     for b in B:
         if b['t'] == 'table':
+            if not tables: continue
             for r, row in enumerate(b['rows']):
                 for c, cell in enumerate(row):
                     if cell: U.append((f'{b["tid"]}.{r}.{c}', 'cell', cell))
-        elif b['ar']: U.append((b['id'], b['t'], b['ar']))
+        elif b['ar'] and not tables: U.append((b['id'], b['t'], b['ar']))
     return U
 
 def keep(path, U):
@@ -93,6 +95,7 @@ if __name__ == '__main__':
         U = units([b for b in B if b['part'] in g and not b.get('ref')])
         keep(OUT/'chunks'/f'iqal_{gi}.tsv', U)
         print(f'iqal_{gi}', len(U), 'units', sum(len(u[2].split()) for u in U), 'words')
+    keep(OUT/'chunks'/'iqal_tables.tsv', units(B, tables=True) + [(b['id'], b['t'], b['ar']) for b in B if b['part'] == -1])
     print('third-party figures left out:', sk, '| own figures:', sum(b['t'] == 'fig' for b in B), '| diagrams:', sum(b['t'] == 'diagram' for b in B))
     # 2. two artist statements (Arabic only) for Book 3
     for key, slug in (('asl', 'أصل-origin-765'), ('kabirt', 'كبرت-ـ-البيان-الفني-٢٠٢٤-1135')):

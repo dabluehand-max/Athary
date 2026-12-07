@@ -1,4 +1,4 @@
-# Handoff: Ahmad Haddad's artist's books (Book 1 first)
+# Handoff: Ahmad Haddad's three artist's books
 
 Open a Claude Code session on Ahmad's laptop (Claude desktop app → Code, or `claude` in a terminal), inside a clone of `dabluehand-max/athary`, and paste this:
 
@@ -10,35 +10,40 @@ Everything below is for that session.
 
 ## Who and what
 
-You are continuing a book project for Ahmad Haddad: visual artist and writer, founder of Haddad Studio (JAX District, Riyadh). Talk to him in casual Gulf Arabic/English. He has ADHD: short steps, no long recaps. Anything written for third parties (book copy, captions) is clean formal Arabic. Banned in both registers: clichés, filler connectors, the "ليس… بل" structure, inflated enthusiasm, canned closings. Run a separate review pass on any Arabic you write. He wants your opinion argued, then the final call left to him.
+You are continuing a book project for Ahmad Haddad: visual artist and writer, founder of Haddad Studio (JAX District, Riyadh). Talk to him in casual Gulf Arabic/English. He has ADHD: short steps, no long recaps. Anything written for third parties (book copy, captions) is clean formal Arabic. Banned in both registers: clichés, filler connectors, the "ليس… بل" structure, inflated enthusiasm, canned closings. Run a separate review pass on any Arabic you write. He wants your opinion argued, then the final call left to him. He does not want files or artifacts he did not ask for.
 
 ## His goals (in his words, 3 Dec 2026)
 
 - Take part in the **next PaperBack Art Book Fair**, then possibly the Riyadh International Book Fair.
 - Have **more than one book** as an artist: books that show his artworks, talk about them, show his writing, and tie the two together.
-- The books must be **art books, not documentation**: images filling the page, texts shown in an artistic way. He asked for references on how images sit on the page and how text is displayed.
+- The books must be **art books, not documentation**: images filling the page, texts shown in an artistic way.
 - Earlier answers: primary goal = a limited-edition artist's book (numbered, signed, the book itself an artwork). Secondary = a product the public can buy. Language = fully bilingual, every text in Arabic and English.
 
-PaperBack facts found so far: organised by the Diriyah Biennale Foundation at JAX District. Editions: 1–3 Nov 2024, 6–8 Nov 2025, 3–5 Dec 2026 (23 organisations from 19 countries). No dates for a fourth edition were found. No open call, application form, fee or table size was found for any edition: exhibitors look selected by the Foundation's own team, and they are publishers, bookshops and collectives rather than single artists. See "Fairs" near the end of this file for the ways in. Sources: [Arab News](https://www.arabnews.pk/saudi-arabia/third-paperback-art-book-fair-returns-to-diriyah-3007836), [Sabq](https://sabq.org/article/مؤسسة-بينالي-الدرعية-تطلق-الدورة-الثالثة-من-معرض-الكتب-الفنية-paperback-في-ديسمبر-2026), [Al-Eqtisadiah](https://www.aleqt.com/الأخبار/بينالي-الدرعية-تعلن-عن-معرض-الكتب-الفنية-بمشاركة-23-جهة-من-19-دولة-16776), [Saudi Gazette](https://saudigazette.com.sa/article/646209/SAUDI-ARABIA/Diriyah-Biennale-Foundation-launches-first-PaperBack-ndash-Art-Book-Fair-in-Saudi-Arabia).
+PaperBack facts found so far are under "Fairs" near the end of this file. Most were read in search extracts, not on the pages themselves: verify from the laptop before quoting.
+
+## Where the work stands (7 Dec 2026)
+
+All three books are laid out from cover to colophon as review proofs. Ahmad has received the three PDFs and has **not reacted to any of them yet**. Nothing is print-ready: images are at website resolution, and every translation and every piece of Arabic written by Claude awaits his review.
+
+| | Book 1 | Book 2 | Book 3 |
+|---|---|---|---|
+| Title | «أخيط الحياة بالرسم والشعر» / *I Stitch Life with Drawing and Poetry* | «كيف يتحرك السعودي؟» / *How Does the Saudi Move?* | «الخطوة الثالثة» / *The Third Step* |
+| What it is | All 35 literary texts and two prose openers, with the pen drawings | The agal study in full, the study «حدود جمال الرجل السعودي», the statement of «كبرت» | Paintings, pastel, collage, digital work, figure drawing, one installation; statements, biography, CV |
+| Pages | 320 (20 signatures) | 240 (15 signatures) | 256 (16 signatures) |
+| Accent | ballpoint blue `#2733a6` | agal black `#141414` with shemagh red `#b3261e` | burnt vermilion `#c0401a` |
+| Layout script | `build/build.py` + `build/matter.py` | `build/book2.py` + `build/flow.py` | `build/book3.py` |
+| Proof (screen copy) | `proofs/book1-full-v1.pdf` | `proofs/book2-full-v1.pdf` | `proofs/book3-full-v1.pdf` |
+
+The three colours and the three titles are proposals. Book 2's title is the title of Part Four of the study; Book 3's and Book 1's are lines of his own.
 
 ## Decisions already made
 
-1. **Three companion books with one design.** Build Book 1 now.
-   - Book 1 «أخيط الحياة بالرسم والشعر» / *I Stitch Life with Drawing and Poetry*: all 35 literary texts with the pen drawings. The title is his own line from «فالتتركيني أحبك» (2018).
-   - Book 2 «كيف يتحرك السعودي؟»: the research (the 'iqal study, ~23,000 words, and «حدود جمال الرجل السعودي»). Text-led. Its 204 images are mostly third-party and need rights. Not started.
-   - Book 3 «الخطوة الثالثة»: paintings, pastel, collage, installations, full biography. Needs proper photographs or scans. Not started.
-2. **Format:** 17 × 24 cm, opens from the right. Arabic on the right-hand page, English facing it on the left.
-3. **Limited edition idea:** exposed spine sewn with thread the blue of a ballpoint pen; one page in every copy left blank for him to draw on by hand; numbered and signed. The trade edition has the same interior. Edition size is his decision: leave «نسخة ــــ من ــــ» blank. (A suggestion only: 95 copies, for his birth year 1995.)
-4. **Art direction v2** (after he rejected the quiet "drawing centred on a white page" look). See `proofs/book1-direction-sample-v1.pdf`, generated by `build/sample.py`. He has received it and has **not yet reacted**: get his reaction first.
-   - Drawings fill the page and run off its edges; landscape drawings cross the whole opened book.
-   - Titles in a hand-like script (placeholder font: Aref Ruqaa) in ballpoint blue.
-   - Whole pages flooded with blue (`#2733a6`), text reversed in white.
-   - One line of a poem set huge, as an image.
-   - Poem pages stay calm and readable: Arabic in black (Amiri 12.9 pt), English in blue (Crimson Pro 10.9 pt), same 7 mm line pitch, so **each Arabic line faces its English line** across the gutter. Text pages carry no drawings; image pages carry no body text.
-   - A dashed blue line (the "stitch") is the only ornament.
-5. **Text rules:** his spelling is kept exactly («كنتي», «انتي», dropped hamzas). He writes about it himself in «أستحي من لغتي العربية». Only six evident typing slips were fixed, logged in `data/textlog.md`. Untitled texts take their first line as title; his numeral titles («٣», «٣.», «١.») stay.
-6. **Never use** the images embedded in his old blog posts (`[IMG …]` in the journal source): they are other artists' work.
-7. **Never invent** dates, sizes, edition numbers, exhibition names in Arabic, or biography. Ask him.
+1. **Three companion books, one design.** 17 × 24 cm, opens from the right. Arabic on the right-hand page, English facing it on the left. One PDF page of a "spreads" file is one opened spread (340 × 240 mm).
+2. **Limited edition idea:** exposed spine sewn with thread the blue of a ballpoint pen (Book 1; a thread in each book's own colour for the other two is a suggestion, not agreed); in Book 1 one page in every copy is left blank for him to draw on by hand; numbered and signed. The trade edition has the same interior. Edition size is his decision: «نسخة ــــ من ــــ» stays blank. (A suggestion only: 95 copies, for his birth year 1995.)
+3. **Art direction** (after he rejected a quiet "drawing centred on a white page" look): works fill the page and run off its edges; landscape works cross the whole opened book; titles in a hand-like script (placeholder font: Aref Ruqaa); whole pages flooded with the book's colour, text reversed in white; one line of a text set huge, as an image; reading pages stay calm (Amiri for Arabic, Crimson Pro for English); a dashed line (the "stitch") is the only ornament.
+4. **Text rules:** his spelling is kept exactly («كنتي», «انتي», dropped hamzas); he writes about it himself in «أستحي من لغتي العربية». Evident typing slips fixed in Book 1 are logged in `data/textlog.md`. Nothing of his is rewritten; where something is left out, the book's "Note on This Copy" says so.
+5. **Never use** the images embedded in his old blog posts or the third-party figures of the agal study (other people's work). `prep_study.py` drops them.
+6. **Never invent** dates, sizes, edition numbers, exhibition names in Arabic, or biography. Ask him.
 
 ## What exists in the repo (`haddad-books/`)
 
@@ -46,138 +51,91 @@ PaperBack facts found so far: organised by the Diriyah Biennale Foundation at JA
 |---|---|
 | `data/src/pieces.json` | The studio journal: 40 pieces by Ahmad (35 literary, 3 art texts, 2 studies). |
 | `data/src/gallery.json` | 330 works with ids, titles, years, sizes, media; his bio, statement and CV. |
-| `data/poems_en_1.txt`, `poems_en_2.txt` | Draft English translations of the 35 texts (written by Claude, not yet reviewed by Ahmad). |
-| `data/poems.json` | Generated: every text as blocks of lines, Arabic and English paired line by line. |
-| `build/prep_text.py` | Builds `poems.json`; fails loudly if Arabic and English line counts differ. |
-| `build/fetch_images.py` | Downloads the web images (max 1400 px) into `assets/img/`. |
-| `build/prep_images.py` | webp → JPEG in `assets/plates/`, pushing the paper to pure white so a drawing sits on the page with no visible box. Has per-work white points and crops. |
-| `build/sample.py` | The ten sample spreads (one PDF page = one opened spread, 340 × 240 mm). **This is the current design.** |
+| `data/poems_en_1.txt`, `poems_en_2.txt`, `data/poems.json` | Book 1: draft English of the 35 texts, and every text as paired Arabic/English lines (built by `build/prep_text.py`, which fails if line counts differ). |
+| `data/book2/*.json` | Book 2: the studies as ordered blocks with stable ids (`q0001`… for the agal study, `ja`/`je` for the beauty study, `k` for «كبرت»). Built by `build/prep_study.py`. |
+| `data/book2/chunks/*.tsv`, `data/book2/en/*.tsv` | Book 2: the Arabic by id, and Claude's English by the same id. `TRANSLATION_BRIEF.md` holds the glossary and rules used. **The English is keyed to the ids: do not renumber blocks.** |
+| `build/fetch_images.py` | Downloads web images (max about 1400 px) into `assets/img/`, and the journal photographs of the studies into `assets/journal/`. |
+| `build/prep_images.py` | webp → JPEG in `assets/plates/`; pushes paper to white so a drawing sits on the page with no visible box. Per-work white points and crops. |
+| `build/build.py` | The engine all three books share (spreads, placement of ink, running feet, anchors, writer), and the layout of Book 1. `build/matter.py` holds Book 1's editorial side: sequence, pairings of texts and drawings, front and back matter. |
+| `build/book2.py`, `build/book2.css` | Book 2. `build/flow.py` sets long prose: the browser breaks it into pages, Python rebuilds them. `fitted()` in `book2.py` copyfits each part so Arabic and English end on the same page (type a tenth of a point smaller or larger, or the page one line deeper or shallower; it prints what it chose). |
+| `build/book3.py`, `build/book3.css` | Book 3. |
 | `build/render.cjs` | HTML → PDF with Playwright Chromium. |
-| `build/book.css`, `build/paginate.js` | Engine from the earlier quiet design (single pages). The stylesheet is superseded; `breakRows`/`adjust` in `paginate.js` (stanza-aware page breaking, balancing of last pages) are worth reusing. |
+| `build/finish_pdf.py` | Printer's file: trim and bleed boxes, right-to-left reading direction, title. |
+| `build/contact.py` | Contact sheets of a spreads PDF, for checking a layout by eye. |
+| `build/sample.py`, `build/book.css`, `build/paginate.js` | Earlier direction sample and engine. Superseded; kept for reference. |
 | `proofs/` | PDFs shown to Ahmad. |
 
-`assets/` and `out/` are gitignored.
+`assets/` and `out/` are gitignored: rebuild them on the laptop.
 
-Set-up on the laptop:
+Set-up and build:
 
 ```
 cd haddad-books/build
-npm install                      # fonts (@fontsource)
+npm install                       # fonts (@fontsource)
 npm install playwright && npx playwright install chromium
-pip install pillow numpy pypdf
-cd .. && python3 build/fetch_images.py && python3 build/prep_images.py
-python3 build/prep_text.py       # must end with "bad 0"
-python3 build/sample.py && node build/render.cjs out/sample.html out/sample.pdf
+pip install pillow numpy pypdf beautifulsoup4
+cd ..
+python3 build/fetch_images.py && python3 build/prep_images.py
+python3 build/prep_text.py        # Book 1 text; must end with "bad 0"
+
+# one book (book1 = build.py, book2 = book2.py, book3 = book3.py)
+python3 build/book2.py
+node build/render.cjs out/book2-view.html  out/book2-spreads.pdf        # reading copy, one spread per page
+node build/render.cjs out/book2-pages.html out/book2-pages-raw.pdf      # single pages with 3 mm bleed
+python3 build/finish_pdf.py out/book2-pages-raw.pdf out/book2-pages.pdf # printer's file
+python3 build/book2.py --screen && node build/render.cjs out/book2-screen.html out/book2-screen.pdf   # light copy for the phone
+python3 build/contact.py out/book2-spreads.pdf out/cs/book2             # contact sheets
 ```
 
-(`pdftoppm` from poppler is handy for turning PDF pages into PNGs to look at.)
+Run the normal build before `--screen`. Each build prints its spread and page count; keep every book on a multiple of 16 pages. `prep_study.py` only needs running if the journal sources change, and then the ids must stay as they are.
 
 ## What to do next
 
-1. **Get his reaction to the sample.** Which spreads does he want more of, which less. Adjust `sample.py` until he says yes.
-2. **Find the originals on the laptop.** Web files are 1400 px at most: a page-filling image prints at about 150 ppi, a full-spread one at about 100 ppi. Ask him where his artwork folders are, match files to the work ids in `gallery.json` by looking at them, write the mapping to `data/hires_map.json`, and copy the files to `assets/hires/` (gitignored). Report which works have no high-resolution file: those need scanning (600 ppi for ballpoint line work) or reshooting. Also look for pen drawings that are on the laptop and not on the site.
-3. **His handwriting for the titles** (suggested to him, not yet agreed). If he agrees: he writes the list in "Handwriting list" below with a blue ballpoint on white paper, scans at 600 ppi, and you cut each one out to replace the placeholder font.
-4. **Lay out the whole of Book 1** in direction v2, as spreads, following "Structure and pairings". Paginate poems by measuring row heights in the browser (the grid in `sample.py` already aligns the two languages; reuse the breaking logic of `paginate.js`). Aim for a page count that is a multiple of 16.
-5. **Give him the review list** ("Open questions for Ahmad") in small batches, not all at once.
-6. **Print files:** 3 mm bleed, keep text 6–12 mm from the trim, split spreads into single pages, mark the PDF right-to-left, tell the printer the book binds on the right. Saudi route for the trade edition: content clearance (فسح), ISBN and legal deposit through King Fahd National Library.
-7. Commit on `claude/youthful-mendel-7owzt5`. No pull request unless he asks. No model names in commits or files. Lovable (the studio site, project "Midad Studio") costs credits per change: read only, ask before any change.
+1. **Get his reaction to the three proofs**, one book at a time, starting with whichever he opens first. Ask what he wants more of and less of. Then the colours and titles.
+2. **Find the originals on the laptop.** Web files are 1400 px at most: a page-filling image prints at about 150 ppi, a full-spread one at about 100 ppi. Ask him where his artwork folders are, match files to the work ids in `gallery.json` by looking at them, write the mapping to `data/hires_map.json`, copy the files to `assets/hires/` (gitignored), and make `prep_images.py` prefer them. Report which works have no high-resolution file: those need scanning (600 ppi for ballpoint line work) or reshooting. Also look for works that are on the laptop and not on the site.
+3. **Book 2 needs from the laptop:** a clean scan of the cover drawing (`identity-010`, now cut out of a phone photograph of the sketchbook); the survey export from the form (the spread now shows screenshots of its charts: redraw them from the numbers); photographs of «كبرت» (the study mentions a draft with 21 images; none is in the book); the installation photographs of «يا ابن عمي» at full size.
+4. **His handwriting for the titles** (suggested to him, not yet agreed). If he agrees: he writes the "Handwriting list" below with a ballpoint on white paper, scans at 600 ppi, and you cut each one out to replace the placeholder font.
+5. **Give him the review lists** ("Open questions for Ahmad") in small batches, not all at once.
+6. **Verify the fair facts** in a browser, and find out how one gets a table at the next PaperBack.
+7. **Print files:** 3 mm bleed is in the pages files; keep text 6–12 mm from the trim; tell the printer the book binds on the right. Make a paper dummy before any print order. Saudi route for a trade edition: content clearance (فسح), ISBN and legal deposit through King Fahd National Library.
+8. Commit on `claude/youthful-mendel-7owzt5`. No pull request unless he asks. No model names in commits or files. Lovable (the studio site, project "Midad Studio") costs credits per change: read only, ask before any change.
 
-## Structure and pairings for Book 1
+## Editorial choices made by Claude that he has not confirmed
 
-Front: half-title; frontispiece drawing + title page; rights page + epigraph; contents (sections only).
+**Book 1.** Which drawing meets which text (`TEXT` in `build/matter.py`); the four chapter titles (his lines) and the life notes under them (from his CV only); the big lines set as images; the English of all 35 texts; the note on the text, the colophon and the "page left for the pen".
 
-Two prose openers, each a title spread then text:
-- «أستحي من لغتي العربية» (2026): his own account of his Arabic. It prepares the reader for the spelling and for the two languages. Drawing: `identity-011` (self-portrait, 2025; needs the crop in `prep_images.py`).
-- «وكان القلم أولًا» (2024, his own English exists in `pieces.json`, slug `the-pen-857`): why the pen, why blue. Drawing: `pens-051` (the blue hand) or `pens-054`.
+**Book 2.**
+- The English of the whole agal study, both tables, the diagram labels, the statement of «كبرت» and the acknowledgements is Claude's draft. The beauty study's English is his own as published, except that the line "Here’s the translation of your text into English:" was dropped.
+- Web-only sentences were cut from one paragraph (`q0007`: "this is the full text version… on the website") and its lead reworded to «كيف يُقرأ هذا البحث».
+- The three diagrams are redrawn in the book's colours.
+- The works of the "Identity" collection that open the parts were assigned to parts by Claude (`ART` in `book2.py`); the sentence set alone on black in each part is taken word for word from that part (`PQ`).
+- Table 1's reference marks [150]–[182] were removed from the table: the reference list ends at [100].
+- The answers to the survey question «ممكن تذكره؟» are left out: in the source they run together with no breaks (`ja0071`).
+- One pair of emoji was removed from his English of a survey answer; the Arabic answers are printed with their own spelling.
+- The second study is set from the journal's Arabic (spoken register) exactly as written.
 
-Four chapters, titled with his own lines. Chapter opener = blue page with numeral and line, facing a drawing; a few life notes taken from his CV only.
-
-| # | Arabic title | English | Years | Life notes (from `cv_en`) |
-|---|---|---|---|---|
-| 1 | هناك فراشة في فمي | There Is a Butterfly in My Mouth | 2017–2019 | 2018 Azraq, solo exhibition, Ash Café, Jeddah · 2018–2020 art director and art teacher, Abdulraouf Khalil Museum, Jeddah · 2019 founds DaBlueHands Collective |
-| 2 | لم ارسم نفسي ولا لمره بجناح | I Never Drew Myself, Not Even Once, with a Wing | 2020 | 2020 Reflection, solo exhibition, Azur Gallery, Jeddah · 2020–2023 Your Artistic Reflection, long-term project |
-| 3 | في هذا الكوكب مكان للدوائر | On This Planet There Is Room for Circles | 2022–2023 | 2022–2023 art educator with Riyadh Art, Noor Riyadh, Hayy Jameel · 2023 Sindbad: I See the Land, Jeddah · 2023 Madinah Arts Symposium, artist and art director · 2023 founds Haddad Studio, JAX |
-| 4 | نحن نلهث يا ورد | We Are Panting, O Roses | 2025–2026 | 2024 Intermix Residency, Diriyah–JAX · 2024 Delicacy of Dualities, Riyadh · 2025 Misk Art Residency, Cycle 10 · 2025 Intermix Residency, POUSH, Paris · 2025 The Lost Other, Paris · 2025 The Nest, Al Riwaq Art Space, Manama |
-
-Poem unit: **title spread** (drawing filling the right page, title large on the left with English title and month/year) → **text spreads** (Arabic right, English left, line facing line) → sometimes an **image spread** or a **big-line spread** before the next poem. Short poems can go reversed on a blue page facing their drawing (see «الفنان يتسائل منزعجاً» in the sample).
-
-Pairings (id = poem number in `poems.json`; work ids as in `gallery.json`; "ksp" = `kinda-self-portraits`, "comm" = `communication`, "fem" = `the-feminine`). These are an editorial proposal made from small previews. Look at each image properly and change what does not hold.
-
-| Poem | Title-spread drawing | Extra image spread |
-|---|---|---|
-| 706 فراشة في فمي | pens-037 (small file: 508 px, keep it small or find the original) | |
-| 714 تعلم انك ستحيا | pens-046 (blindfolded woman) | |
-| 12 أي ربي | pens-006 (sun, kneeling figure) | |
-| 695 فالتتركيني أحبك | pens-023 | |
-| 55 ضلوع | pens-034 (ribs) | pens-016 «هيكل» + baseera-001 «ريدباي» |
-| 26 كن وحيدا | pens-041 | pens-004, pens-020 |
-| 686 إكرهيه | pens-015 | |
-| 690 افتح فاك بيديك | pens-018 | |
-| 670 فرح | pens-003 | |
-| 666 إن هذا الكون لا يضيع فيه شيء | pens-054 «ليل أزرق» | pens-055 |
-| 662 الحركة الأولى | baseera-002 «كوني» (the poem turns on "kun") | pens-011, pens-056 |
-| 675 قصيدة زعلانة | pens-012 | |
-| 729 ٣ | pens-033 | full spread: pens-027 «حلم»; pens-036 «عيون» |
-| 726 حوار مع الحزن الزعلان | pens-042 | |
-| 719 غضب | pens-024 | pens-010 |
-| 680 الفنان يتسائل منزعجاً | pens-039 (winged, haloed man) | fem-005 + ksp-007 as a "reply" |
-| 699 محاولة نجاة ناجحة | pens-019 (the whale-bird: "وأنك حوت") | |
-| 632 تشبهين الجنة في كل شيء | baseera-004 «ريتا» | pens-035 |
-| 1057 على مهل | pens-049 (red flower, long stem) | |
-| 653 وردةٌ تحترقْ | pens-053 | |
-| 637 ٣. | pens-047 (faint child) | pens-008 / comm-001 ("أنا معك") |
-| 627 ١. | pens-040 | |
-| 733 عاديّ | pens-001 | |
-| 642 كتف البدائي | pens-028 | |
-| 6 أنثى واحدة | pens-032 (a woman whose dress is made of faces) | |
-| 750 جائعٌ الان | comm-003 | |
-| 752 دائرة | pens-030 (full spread, with the big line «في هذا الكوكب مكان للدوائر») | pens-045, pens-029 |
-| 763 حياة المكعب | ksp-008 | ksp-006 |
-| 760 جدة | pens-026 | |
-| 1056 هو لا يحبك أنتي | pens-044 | |
-| 1058 قليلا منك يكفي | pens-005 (the bird on the shoulder) | |
-| 1173 خطوة في عشب أخضر بارد | pens-002 | |
-| 1174 كنتي بين يدي عيسى | pens-038 (four figures joined by a red thread) | pens-025 |
-| 1171 أريد أن أأكل شاعرا | pens-048 | |
-
-Frontispiece: pens-050. Cover: pens-051 hanging from the top edge (see sample).
-
-Back: index of texts with dates; list of works with thumbnails and page numbers (most pen works have no year or size in `gallery.json`: ask him); note on the text and translation; short English notes on references; biography (his own `bio_ar`, `bio_en`, `statement_ar`, `statement_en`; note that the second paragraph of `statement_ar` repeats the first paragraph at its end, a site glitch); colophon; the page left for the pen.
-
-## Copy drafted for the book (Arabic reviewed against his rules; he has not seen it)
-
-**Title page:** أحمد حداد · أخيط الحياة بالرسم والشعر · نصوص ورسوم، ٢٠١٧–٢٠٢٦ · حداد استديو
-Ahmad Haddad · I Stitch Life with Drawing and Poetry · Texts and Drawings, 2017–2026 · Haddad Studio
-
-**Epigraph:** «فأنا يا صديقتي أخيط الحياة / بالرسم والشعر» — من «فالتتركيني أحبك»، ٢٠١٨
-"for I, my friend, stitch life / with drawing and poetry"
-
-**Rights page:** © أحمد حداد. جميع الحقوق محفوظة. النصوص والرسوم للفنان. الترجمة الإنجليزية مسودة أولى بانتظار مراجعته. حداد استديو، حي جاكس، الرياض. نسخة مراجعة.
-
-**عن النص والترجمة:**
-كُتبت هذه النصوص بين عامي ٢٠١٧ و٢٠٢٦، ونُشرت في مدونة الفنان وفي مجلة الاستديو. التواريخ المثبتة تواريخ النشر الأول.
-حافظت هذه الطبعة على إملاء الكاتب كما هو: «كنتي» و«انتي» و«فالتتركيني»، والهمزات التي يسقطها، والفواصل التي يتجنبها. هذا الإملاء جزء من صوته، وقد كتب عنه بنفسه في النص الذي يفتتح الكتاب. اقتصر التصحيح على أخطاء الطباعة الواضحة.
-النصوص التي لا عنوان لها عُنونت بسطرها الأول، وبقيت الأرقام التي عنون بها الكاتب بعض نصوصه كما وضعها.
-الرسوم كلها للفنان. اختير لكل نص رسم يقاربه في الصورة أو في السؤال، وهذا الاقتران اجتهاد من التحرير يراجعه الفنان.
-الترجمة الإنجليزية مسودة أولى تتبع الأصل سطرًا بسطر، وتنتظر مراجعة الكاتب قبل أي طباعة.
-
-**A Note on the Text and the Translation:**
-These texts were written between 2017 and 2026 and appeared on the artist's blog and in the studio's journal. The dates given are those of first publication.
-This edition keeps the writer's spelling as it is: the hamzas he drops, the commas he avoids, the feminine endings written as they are spoken. That spelling is part of his voice, and he writes about it himself in the text that opens the book. Corrections are limited to evident typing slips.
-Untitled texts take their first line as a title. The numerals the writer used as titles stand as he set them.
-All drawings are by the artist. Each text is paired with a drawing that meets it in image or in question; the pairing is an editorial proposal for the artist to review.
-The English translation is a first draft. It follows the Arabic line by line, so that each line faces its original across the gutter, and it awaits the writer's review before any printing. Words that were English in the original are set in italics.
-
-**Colophon:** صُفّ هذا الكتاب بخط أميري للعربية وكريمسون برو للإنجليزية. قطعه ١٧ × ٢٤ سم. يُجلَّد بكعب مكشوف مخيوط بخيط أزرق بلون الحبر الجاف. في كل نسخة من الطبعة المحدودة صفحة تُركت للقلم، يرسم عليها الفنان بيده. نسخة ــــ من ــــ
-Set in Amiri and Crimson Pro. 17 × 24 cm. Bound with an exposed spine, sewn in thread the blue of a ballpoint pen. In every copy of the limited edition one page is left for the pen, and the artist draws on it by hand. Copy ___ of ___
-
-**The pen page:** تُركت هذه الصفحة للقلم · This page is left for the pen
-
-**English notes (check each before use):** Mohammed Abdu, Saudi singer · Talal: Talal Maddah, the Saudi singer who died on stage in 2000 · nahawand: a melodic mode of Arabic music · barha: the open yard between houses in old Hijazi quarters · "Be" (kun): the command of creation in the Quran · "but he forgot, and We found in him no resolve": Quran 20:115, on Adam · "strike with your foot": Quran 38:42, to Job · Muawiya's hair: the caliph's proverbial thread that never snaps, slackened when people pull and pulled when they slacken · Spacetoon: an Arabic children's television channel · Layla: the beloved of Qays, "Majnun Layla" · al-Jalila: al-Jalila bint Murra, whose brother killed her husband in the War of Basus · ghabana / ghubna: the Hijazi turban cloth / the feeling of being wronged; the two words differ by a vowel · Ahad, Uhud, Ahmad: "the One", the mountain north of Madinah, and the poet's name · the Dome: the Green Dome in Madinah, his birthplace · iqal: the black cord that holds the head-cloth · ghunna, idgham, tanwin: terms of Quranic recitation · tahiyyat: the words said while seated in prayer · the empty cloak: after al-Hallaj · Hussein: grandson of the Prophet, killed at Karbala in 680.
+**Book 3.**
+- 201 of the 274 works outside the pen drawings are shown; the sequence and the pairings on each spread are Claude's (`CH` in `book3.py`).
+- The Arabic of the collection statements, the biography, the artist's statement and the CV was drafted or edited by Claude from his site texts.
+- «أصل» is printed abridged: passages copied from reference works are left out and his own lines stay.
 
 ## Open questions for Ahmad
 
-Translation choices that need his word (poem id in brackets):
+Things in his own sources that do not agree, or look unfinished:
+- The Paris exhibition is "The Lost Other" in his CV and «The Last of Others» in the agal study's caption. Which is right?
+- «كبرت» in English: "I Grew Up" (his English in the study) or "You Grew Up" (his English on the statement)? The book uses "I Grew Up".
+- The agal study still carries a placeholder, printed as it stands: «هذا القسم يُملأ بالنتائج والرسوم عند توفر المقاطع» (`q0171`). His own note says sources [31] and [32] need their exact titles. Foucault is cited as both [19] and [25].
+- Spellings: «الثول» in the beauty study (`ja0140`); "Noura Al-Shuqair" in English; "prevision" in the Baseera statement; "Hayy Jameel, Riyadh" in the CV.
+- Are the photographs filed under "painting-collage" on the site pictures of «كبرت»?
+- Years, sizes and media missing for many works, most of the pen drawings among them.
+
+Decisions that are his:
+- The three-book plan, the three titles, the three colours.
+- Edition sizes and price tiers.
+- Arabic names of exhibitions and projects (Reflection, Sindbad: I See the Land, Delicacy of Dualities, The Lost Other, The Nest, Your Artistic Reflection, Madinah Arts Symposium, Ash Café, Azur Gallery, DaBlueHands, Intermix, POUSH). Until he gives them, the Latin form stays.
+- Clearance risk for a Saudi trade edition: nudity (several works in Books 1 and 3), religious quotations and imagery, one profanity in Book 1 («كسم الأمل»), found photographs inside the collages, identifiable people in photographs, and the survey respondents' words. Whether the trade edition differs from the limited one.
+
+Book 1, translation choices that need his word (poem id in brackets):
 - [729] «لنقف أمام المرأة عراة بلا انعكاس»: translated as "the mirror". Did he mean المرآة?
 - [12] «أجر الهوى معك»: translated "I tug at love with you". Is it a song lyric?
 - [726] «متى يأتي ليكتب / متى يبكي ليرسم»: who comes, the sorrow or the artist?
@@ -191,20 +149,20 @@ Translation choices that need his word (poem id in brackets):
 - [1171] «أمد يدي في الهوى»: "into love" (the pun with air is lost). The last two lines.
 - English diacritics: macrons kept (nūn), dots and ʿ/ʾ should be simplified (ḥ→h, ʿ→‘) because Crimson Pro may lack them: do this in `prep_text.py`.
 
-Other decisions:
-- Book title, and whether the three-book plan stands.
-- Edition size and price tiers.
-- Arabic names of exhibitions and projects (Reflection, Sindbad: I See the Land, Delicacy of Dualities, The Lost Other, The Nest, Your Artistic Reflection, Madinah Arts Symposium, Ash Café, Azur Gallery, DaBlueHands). Until he gives them, keep the Latin form.
-- Years and sizes for the pen works that have none.
-- Clearance risk for a Saudi trade edition: nudity (e.g. pens-013, comm-003, fem-005, ksp-007), religious imagery in several poems, and one profanity («كسم الأمل» in 1173). His decision whether the trade edition differs from the limited one.
-
 ## Handwriting list (if he agrees to write the titles himself)
 
-Book title: أخيط الحياة بالرسم والشعر
+Book 1 — title: أخيط الحياة بالرسم والشعر
 Chapters: هناك فراشة في فمي · لم ارسم نفسي ولا لمره بجناح · في هذا الكوكب مكان للدوائر · نحن نلهث يا ورد
 Openers: أستحي من لغتي العربية · وكان القلم أولًا
 Poems: فراشة في فمي · تعلم انك ستحيا · أي ربي · فالتتركيني أحبك · ضلوع · كن وحيدا · إكرهيه · افتح فاك بيديك · فرح · إن هذا الكون لا يضيع فيه شيء · الحركة الأولى · قصيدة زعلانة · ٣ · حوار مع الحزن الزعلان · غضب · الفنان يتسائل منزعجاً · محاولة نجاة ناجحة · تشبهين الجنة في كل شيء · على مهل · وردةٌ تحترقْ · ٣. · ١. · عاديّ · كتف البدائي · أنثى واحدة · جائعٌ الان · دائرة · حياة المكعب · جدة · هو لا يحبك أنتي · قليلا منك يكفي · خطوة في عشب أخضر بارد · كنتي بين يدي عيسى · أريد أن أأكل شاعرا
 Also: تُركت هذه الصفحة للقلم
+
+Book 2 — title: كيف يتحرك السعودي؟
+Parts: المقدمة · مشكلة البحث والسؤال والمنهج · أنواع اللباس · كيف يتحرك السعودي؟ · كيف وصلنا إلى العقال؟ · تشريح العقال · المعاني الخفية · الحجاز · العقال في الثقافة · المقارنات العالمية · الوحدة والفردية · من البحث إلى الممارسة · النتائج والأسئلة المفتوحة والخاتمة · المراجع والملاحق
+Also: حدود جمال الرجل السعودي · كبرت · the numerals ١ to ١٤
+
+Book 3 — title: الخطوة الثالثة
+Chapters: الهوية · شبه بورتريهات ذاتية · ما وراء الواقع · الأنثوي · التواصل · بصيرة · لوحات · رسم وكولاج وتوضيح · أعمال رقمية وكولاج · قبل ٤٨ · رسم الجسد واسكتشات · أصل
 
 ## References
 
